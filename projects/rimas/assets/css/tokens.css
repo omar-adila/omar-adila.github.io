@@ -1,0 +1,32 @@
+/* Rimas brand tokens. Colours sampled from the logo and packaging. */
+:root {
+	--rp-maroon-950: #170207;
+	--rp-maroon-900: #2a040b;
+	--rp-maroon-800: #44070f;
+	--rp-maroon-700: #5a0b14; /* logo wordmark */
+	--rp-red: #e3202b;        /* packaging red */
+	--rp-red-deep: #a10f1c;
+	--rp-gold: #e2b866;       /* logo swoosh, a touch brighter on dark */
+	--rp-gold-soft: #f3d79f;
+	--rp-cream: #fbf5ec;
+	--rp-cream-2: #f3e8d8;
+	--rp-ink: #2b1a17;
+	--rp-ink-soft: #6b5651;
+
+	/* Rounded, friendly faces that echo the Rimas wordmark. */
+	--rp-display: "Fredoka", "Baloo Bhaijaan 2", "Nunito", system-ui, sans-serif;
+	--rp-sans: "Nunito", "Baloo Bhaijaan 2", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+	--rp-radius: 24px;
+	--rp-radius-sm: 14px;
+	--rp-ease: cubic-bezier(.22, 1, .36, 1);
+	--rp-soft: cubic-bezier(.45, 0, .25, 1); /* slow in, slow out: product photos growing on hover */
+	--rp-gutter: clamp(20px, 5vw, 72px);
+	--rp-max: 1280px;
+}
+
+/* Arabic (GTranslate sets lang="ar"): rounded Arabic face from the same Baloo family. */
+html[lang^="ar"] {
+	--rp-display: "Baloo Bhaijaan 2", "Fredoka", sans-serif;
+	--rp-sans: "Baloo Bhaijaan 2", "Nunito", sans-serif;
+}

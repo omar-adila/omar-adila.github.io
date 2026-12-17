@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head><meta name="robots" content="noindex,nofollow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Dewan Al-Qasr</title>
+    <meta name="description" content="Premium wedding services at Dewan Al-Qasr — event planning, fireworks shows, and wedding design in Lebanon.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    (function(){
+      var t=localStorage.getItem('dewan_theme')||'dark';
+      var l=localStorage.getItem('dewan_lang')||'en';
+      var h=document.documentElement;
+      h.setAttribute('data-theme',t);
+      h.setAttribute('lang',l);
+      h.setAttribute('dir',l==='ar'?'rtl':'ltr');
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-logo">DEWAN AL-QASR</div>
+    <div class="preloader-bar"></div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">DEWAN <span>AL-QASR</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="venues.html" data-i18n="nav.venues">Venues</a>
+        <a href="services.html" class="active-link" data-i18n="nav.services">Services</a>
+        <a href="gallery.html" data-i18n="nav.gallery">Gallery</a>
+        <a href="menus.html" data-i18n="nav.menus">Menus</a>
+        <a href="reviews.html" data-i18n="nav.reviews">Reviews</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div class="nav-settings">
+        <button class="settings-btn" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-sun" id="themeIcon"></i>
+        </button>
+        <button class="settings-btn lang-btn" id="langToggle" aria-label="Toggle language">
+          <span id="langToggleText">عربي</span>
+        </button>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-bg"></div>
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <span class="label" data-i18n="services.label">What We Offer</span>
+            <h1 data-i18n="services.title">Our Services</h1>
+            <p data-i18n="services.subtitle">From intimate gatherings to grand celebrations</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section-padding">
+        <div class="container">
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="service-icon">💍</span>
+                    <h3 data-i18n="svc.weddings">Weddings</h3>
+                    <p data-i18n="svc.weddings.desc">Lavish wedding receptions with stunning décor, gourmet cuisine, and a dedicated bridal suite.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">💎</span>
+                    <h3 data-i18n="svc.engagements">Engagements</h3>
+                    <p data-i18n="svc.engagements.desc">Celebrate your engagement in style with elegant setups, personalized themes.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">🏢</span>
+                    <h3 data-i18n="svc.corporate">Corporate Events</h3>
+                    <p data-i18n="svc.corporate.desc">Professional event spaces equipped with state-of-the-art technology.</p>
+                </div>
+                <div class="service-card">
+                    <span class="service-icon">🎉</span>
+                    <h3 data-i18n="svc.parties">Private Parties</h3>
+                    <p data-i18n="svc.parties.desc">Host birthdays, anniversaries in a luxurious, fully customizable private setting.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fireworks Section -->
+    <section class="fireworks section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="label" data-i18n="fw.label">Light Up the Sky</span>
+                <h2 data-i18n="fw.title">Fireworks Shows</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="fireworks-grid">
+                <div class="fireworks-card reveal">
+                    <div class="fireworks-card-img">
+                        <img src="images/hero-bg.png" alt="Indoor Sparklers">
+                    </div>
+                    <h3>🎇 Indoor Sparklers</h3>
+                    <p>Atmospheric cold spark fountains for magical first dances and indoor grand entrances.</p>
+                    <div class="fireworks-price">From $300</div>
+                </div>
+                <div class="fireworks-card reveal reveal-delay-1">
+                    <div class="fireworks-card-img">
+                        <img src="images/fireworks-palace.jpg" alt="Outdoor Sky Show">
+                    </div>
+                    <h3>🎆 Outdoor Sky Show</h3>
+                    <p>Breathtaking high-altitude fireworks exploding across the Bekaa sky above Dewan Al-Qasr.</p>
+                    <div class="fireworks-price">From $800</div>
+                </div>
+                <div class="fireworks-card reveal reveal-delay-2">
+                    <div class="fireworks-card-img">
+                        <img src="images/fireworks-waterfall.jpg" alt="Stage Pyrotechnics">
+                    </div>
+                    <h3>✨ Stage Pyrotechnics</h3>
+                    <p>Cascading sparkler curtains and sync pyrotechnics for unforgettable couple dances.</p>
+                    <div class="fireworks-price">From $500</div>
+                </div>
+                <div class="fireworks-card reveal reveal-delay-3">
+                    <div class="fireworks-card-img">
+                        <img src="images/fireworks-staircase.png" alt="Grand Finale Package">
+                    </div>
+                    <h3>💫 Grand Finale Package</h3>
+                    <p>Full-venue synchronised fireworks, fountains, and sparklers for an epic grand entrance and finale.</p>
+                    <div class="fireworks-price">From $1,500</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wedding Design Section -->
+    <section class="wedding-design section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="label" data-i18n="design.label">Your Vision, Our Craft</span>
+                <h2 data-i18n="design.title">Wedding Design</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="design-grid">
+                <div class="design-card reveal">
+                    <div class="design-card-img">
+                        <img src="images/bride-royal-gold.png" alt="Theme & Concept">
+                    </div>
+                    <h3>Theme & Concept</h3>
+                    <p>We work with you to develop a cohesive and breathtaking theme that reflects your personal style.</p>
+                </div>
+                <div class="design-card reveal reveal-delay-1">
+                    <div class="design-card-img">
+                        <img src="images/design-kosha.jpg" alt="Kosha & Stage Design">
+                    </div>
+                    <h3>Kosha & Stage Design</h3>
+                    <p>Spectacular custom stage setups that make you the center of attention on your big day.</p>
+                </div>
+                <div class="design-card reveal reveal-delay-2">
+                    <div class="design-card-img">
+                        <img src="images/outdoor-tables.png" alt="Floral Arrangements">
+                    </div>
+                    <h3>Floral Arrangements</h3>
+                    <p>Exquisite centerpieces, bouquets, and venue floristry from top local designers.</p>
+                </div>
+                <div class="design-card reveal reveal-delay-3">
+                    <div class="design-card-img">
+                        <img src="images/indoor-staircase-grand.png" alt="Lighting Design">
+                    </div>
+                    <h3>Lighting Design</h3>
+                    <p>Dynamic and romantic lighting setups to set the perfect mood for every moment.</p>
+                </div>
+                <div class="design-card reveal reveal-delay-4">
+                    <div class="design-card-img">
+                        <img src="images/dining-vip-candelabra.jpg" alt="Table Styling">
+                    </div>
+                    <h3>Table Styling</h3>
+                    <p>Luxurious linens, elegant tableware, and curated tablescapes for an unforgettable dining experience.</p>
+                </div>
+                <div class="design-card reveal reveal-delay-5">
+                    <div class="design-card-img">
+                        <img src="images/outdoor-celebration.png" alt="Entrance & Aisle">
+                    </div>
+                    <h3>Entrance & Aisle</h3>
+                    <p>Grand entrance walkways and beautifully decorated aisles for your majestic arrival.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">DEWAN AL-QASR</div>
+          <p data-i18n="footer.desc">A premier luxury wedding hall dedicated to creating unforgettable celebrations. Where elegance meets perfection.</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/dewanalqasr" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/dewanalqaser/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/96181610062" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer.links">Quick Links</h4>
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="venues.html" data-i18n="nav.venues">Venues</a></li>
+            <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+            <li><a href="gallery.html" data-i18n="nav.gallery">Gallery</a></li>
+            <li><a href="menus.html" data-i18n="nav.menus">Menus</a></li>
+            <li><a href="reviews.html" data-i18n="nav.reviews">Reviews</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.venues">Our Venues</h4>
+          <ul>
+            <li><a href="venues.html" data-i18n="venues.outdoor.title">Outdoor Venue</a></li>
+            <li><a href="venues.html" data-i18n="venues.indoor.title">Indoor Hall</a></li>
+            <li><a href="venues.html" data-i18n="venues.suhool.title">Al-Suhool Hall</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.contactinfo">Contact Info</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt gold-text"></i>&ensp;Khiara, West Bekaa</li>
+            <li><i class="fas fa-phone-alt gold-text"></i>&ensp;+961 81 610 062</li>
+            <li><i class="fas fa-envelope gold-text"></i>&ensp;<span data-i18n="footer.reservations">Reservations Required</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer.copyright">&copy; 2026 Dewan Al-Qasr. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+  
+  <script src="script.js"></script>
+  <script src="settings.js"></script>
+<a href="../../index.html#work" dir="ltr" style="position:fixed;bottom:12px;left:12px;background:#191a1ce8;color:#fff;padding:9px 15px;border-radius:30px;font:500 12px/1.3 Arial,sans-serif;box-shadow:0 3px 12px #0002;text-decoration:none;z-index:2147483646">← Omar Adila · Portfolio demo</a></body>
+</html>

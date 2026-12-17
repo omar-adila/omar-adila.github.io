@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head><meta name="robots" content="noindex,nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore our exquisite Lebanese menu packages at Dewan Al-Qasr — Bronze, Silver, Gold, and Platinum tiers.">
+  <title>Our Menus | Dewan Al-Qasr</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    (function(){
+      var t=localStorage.getItem('dewan_theme')||'dark';
+      var l=localStorage.getItem('dewan_lang')||'en';
+      var h=document.documentElement;
+      h.setAttribute('data-theme',t);
+      h.setAttribute('lang',l);
+      h.setAttribute('dir',l==='ar'?'rtl':'ltr');
+    })();
+  </script>
+</head>
+<body>
+
+  <div class="preloader" id="preloader">
+    <div class="preloader-logo">DEWAN AL-QASR</div>
+    <div class="preloader-bar"></div>
+  </div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">DEWAN <span>AL-QASR</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="venues.html" data-i18n="nav.venues">Venues</a>
+        <a href="services.html" data-i18n="nav.services">Services</a>
+        <a href="gallery.html" data-i18n="nav.gallery">Gallery</a>
+        <a href="menus.html" class="active-link" data-i18n="nav.menus">Menus</a>
+        <a href="reviews.html" data-i18n="nav.reviews">Reviews</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div class="nav-settings">
+        <button class="settings-btn" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-sun" id="themeIcon"></i>
+        </button>
+        <button class="settings-btn lang-btn" id="langToggle" aria-label="Toggle language">
+          <span id="langToggleText">عربي</span>
+        </button>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <div class="page-header-bg"></div>
+    <div class="page-header-overlay"></div>
+    <div class="container">
+      <span class="label" data-i18n="menus.label">Curated Dining</span>
+      <h1 data-i18n="menus.title">Our Menus</h1>
+      <p data-i18n="menus.subtitle">Exquisite Lebanese cuisine crafted by master chefs. Choose the tier that suits your celebration.</p>
+    </div>
+  </section>
+
+  <section class="menus section-padding">
+    <div class="container">
+
+      <div class="menu-tabs reveal">
+        <button class="menu-tab active" data-menu="bronze"><i class="fas fa-medal"></i> Bronze</button>
+        <button class="menu-tab" data-menu="silver"><i class="fas fa-medal"></i> Silver</button>
+        <button class="menu-tab" data-menu="gold"><i class="fas fa-crown"></i> Gold</button>
+        <button class="menu-tab" data-menu="platinum"><i class="fas fa-gem"></i> Platinum</button>
+      </div>
+
+      <!-- Bronze Menu -->
+      <div class="menu-content active" id="menu-bronze">
+        <div class="menu-price-header reveal">
+          <div class="menu-tier-badge bronze"><i class="fas fa-medal"></i></div>
+          <h3>Bronze Menu</h3>
+          <div class="menu-price-tag">$25 <span data-i18n="menus.perchair">/ chair</span></div>
+        </div>
+        <div class="menu-grid reveal">
+          <div class="menu-category">
+            <h4><i class="fas fa-bread-slice"></i> Cold Mezze</h4>
+            <ul>
+              <li>Hummus</li>
+              <li>Baba Ghanoush</li>
+              <li>Tabbouleh</li>
+              <li>Fattoush Salad</li>
+              <li>Labneh</li>
+              <li>Vine Leaves (Warak Enab)</li>
+            </ul>
+          </div>
+          <div class="menu-category">
+            <h4><i class="fas fa-fire"></i> Hot Mezze</h4>
+            <ul>
+              <li>Cheese Sambousek</li>
+              <li>Meat Sambousek</li>
+              <li>Falafel</li>
+              <li>Kebbeh Balls</li>
+            </ul>
+          </div>
+          <div class="menu-category">
+            <h4><i class="fas fa-drumstick-bite"></i> Main Course</h4>
+            <ul>
+              <li>Grilled Chicken</li>
+              <li>Rice with Vermicelli</li>
+              <li>Mixed Grill Platter</li>
+            </ul>
+          </div>
+          <div class="menu-category">
+            <h4><i class="fas fa-ice-cream"></i> Dessert &amp; Drinks</h4>
+            <ul>
+              <li>Seasonal Fruit Platter</li>
+              <li>Soft Drinks &amp; Water</li>
+              <li>Arabic Coffee &amp; Tea</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Silver Menu -->
+      <div class="menu-content" id="menu-silver">
+        <div class="menu-price-header reveal">
+          <div class="menu-tier-badge silver"><i class="fas fa-medal"></i></div>
+          <h3>Silver Menu</h3>
+          <div class="menu-price-tag">$40 <span data-i18n="menus.perchair">/ chair</span></div>
+        </div>
+        <div class="menu-grid reveal">
+          <div class="menu-category">
+            <h4><i class="fas fa-bread-slice"></i> Cold Mezze</h4>
+            <ul>
+              <li>Hummus with Pine Nuts</li>
+              <li>Baba Ghanoush</li>
+              <li>Tabbouleh</li>
+              <li>Fattoush Salad</li>
+              <li>Labneh with Garlic</li>
+              <li>Vine Leaves (Warak Enab)</li>
+              <li>Shanklish Salad</li>
+              <li>Muhammara</li>
+            </ul>
+          </div>
+          <div class="menu-category">
+            <h4><i class="fas fa-fire"></i> Hot Mezze</h4>
+            <ul>
+              <li>Cheese Sambousek</li>
+              <li>Meat Sambousek</li>
+              <li>Falafel</li>
+              <li>Kebbeh Balls</li>
+              <li>Cheese Rkakat</li>
+              <li>Sujuk Bites</li>
+            </ul>
+          </div>
+          <div class="menu-category">
+            <h4><i class="fas fa-drumstick-bite"></i> Main Course</h4>
+            <ul>
+              <li>Grilled Chicken</li>
+              <li>Kafta Skewers</li>
+              <li>Lamb Chops</li>
+              <li>Rice with Vermicelli</li>
+              <li>Grilled Vegetables</li>
+            </ul>
+          </div>
+          <div class="menu-category">
+            <h4><i class="fas fa-ice-cream"></i> Dessert &amp; Drinks</h4>
+            <ul>
+              <li>Knefeh</li>
+              <li>Seasonal Fruit Platter</li>
+              <li>Soft Drinks &amp; Juices</li>
+              <li>Arabic Coffee &amp; Tea</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gold Menu -->
+      <div class="menu-content" id="menu-gold">
+        <div class="menu-price-header reveal">
+          <div class="menu-tier-badge gold"><i class="fas fa-crown"></i></div>
+          <h3>Gold Menu</h3>
+          <div class="menu-price-tag">$65 <span data-i18n="menus.perchair">/ chair</span></div>
+        </div>
+        <div class="menu-grid reveal">
+          <div class="menu-category">
+            <h4><i class="fas fa-bread-slice"></i> Cold Mezze</h4>
+            <ul>
+              <li>Hummus with Shawarma Topping</li>
+              <li>Baba Ghanoush</li>
+              <li>Tabbouleh</li>
+              <li>Fattoush with Pomegranate</li>
+              <li>Labneh with Mint &amp; Walnuts</li>
+              <li>Vine Leaves (Warak Enab)</li>
+              <li>Muhammara</li>
+              <li>Shanklish Salad</li>
+              <li>Kibbeh Nayyeh</li>
+            </ul>
+          </div>
+          <div class="menu-category">
+            <h4><i class="fas fa-fire"></i> Hot Mezze</h4>
+            <ul>
+              <li>Cheese Sambousek</li>
+              <li>Meat Sambousek</li>
+              <li>Falafel</li>
+              <li>Kebbeh Balls</li>
+              <li>Halloumi Bites</li>
+              <li>Sujuk &amp; Cheese Flatbread</li>
+              <li>Shrimp Provençal</li>
+            </ul>
+          </div>
+          <div class="menu-category">
+            <h4><i class="fas fa-drumstick-bite"></i> Main Course</h4>
+            <ul>
+              <li>Chicken Shawarma Station</li>
+              <li>Lamb Chops</li>
+              <li>Kafta bil Sanieh</li>
+              <li>Grilled Sea Bass</li>
+              <li>Rice with Almonds &amp; Pine Nuts</li>
+              <li>Roasted Vegetables</li>
+            </ul>
+          </div>
+          <div class="menu-category">
+            <h4><i class="fas fa-ice-cream"></i> Dessert &amp; Drinks</h4>
+            <ul>
+              <li>Knefeh</li>
+              <li>Mafroukeh</li>
+              <li>Assorted Baklava</li>
+              <li>Seasonal Fruit Display</li>
+              <li>Full Beverage Station</li>
+              <li>Arabic Coffee Service</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Platinum Menu -->
+      <div class="menu-content" id="menu-platinum">
+        <div class="menu-price-header reveal">
+          <div class="menu-tier-badge platinum"><i class="fas fa-gem"></i></div>
+          <h3>Platinum Menu</h3>
+          <div class="menu-price-tag">$95 <span data-i18n="menus.perchair">/ chair</span></div>
+        </div>
+        <div class="menu-grid reveal">
+          <div class="menu-category">
+            <h4><i class="fas fa-bread-slice"></i> Cold Mezze</h4>
+            <ul>
+              <li>Hummus with Lamb Shawarma</li>
+              <li>Truffle Baba Ghanoush</li>
+              <li>Tabbouleh</li>
+              <li>Fattoush with Sumac Dressing</li>
+              <li>Labneh with Za'atar &amp; Olive Oil</li>
+              <li>Vine Leaves (Warak Enab)</li>
+              <li>Kibbeh Nayyeh</li>
+              <li>Muhammara</li>
+              <li>Smoked Salmon Platter</li>
+              <li>Sashimi &amp; Sushi Selection</li>
+            </ul>
+          </div>
+          <div class="menu-category">
+            <h4><i class="fas fa-fire"></i> Hot Mezze</h4>
+            <ul>
+              <li>Cheese Sambousek</li>
+              <li>Meat Sambousek</li>
+              <li>Truffle Kebbeh</li>
+              <li>Crispy Halloumi</li>
+              <li>Shrimp Thermidor</li>
+              <li>Lamb Arayes</li>
+              <li>Foie Gras Crostini</li>
+              <li>Lobster Tail Bites</li>
+            </ul>
+          </div>
+          <div class="menu-category">
+            <h4><i class="fas fa-drumstick-bite"></i> Main Course</h4>
+            <ul>
+              <li>Live Shawarma Station</li>
+              <li>Rack of Lamb</li>
+              <li>Grilled Lobster</li>
+              <li>Beef Tenderloin</li>
+              <li>Whole Grilled Sea Bass</li>
+              <li>Saffron Rice with Nuts</li>
+              <li>Truffle Mashed Potatoes</li>
+            </ul>
+          </div>
+          <div class="menu-category">
+            <h4><i class="fas fa-ice-cream"></i> Dessert &amp; Drinks</h4>
+            <ul>
+              <li>Live Knefeh Station</li>
+              <li>Assorted Baklava Tower</li>
+              <li>Mafroukeh &amp; Halawet el Jibn</li>
+              <li>Chocolate Fountain</li>
+              <li>French Pastry Selection</li>
+              <li>Premium Beverage Bar</li>
+              <li>Arabic Coffee &amp; Signature Mocktails</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dining Experience Showcase -->
+      <div class="reveal" style="margin-top: 64px; background: var(--dark-card); border: 1px solid rgba(201,169,110,0.12); border-radius: var(--radius); overflow: hidden; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0; align-items: center;">
+        <div style="height: 100%; min-height: 280px; overflow: hidden;">
+          <img src="images/dining-vip-candelabra.jpg" alt="Dewan Al-Qasr VIP Dining Experience" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+        <div style="padding: 40px 36px;">
+          <span class="label" style="font-family: var(--font-script); color: var(--gold); font-size: 1.4rem; display: block; margin-bottom: 8px;">Authentic Hospitality</span>
+          <h3 style="font-family: var(--font-heading); font-size: 1.8rem; color: var(--ivory); margin-bottom: 14px;">Bespoke Culinary Excellence</h3>
+          <p style="color: var(--text-secondary); font-size: 0.92rem; line-height: 1.8; margin-bottom: 24px;">All banquet menus can be customized to your guests' preferences. Prepared with the finest ingredients and served with legendary Bekaa hospitality.</p>
+          <a href="contact.html" class="hero-cta" style="padding: 12px 28px; font-size: 0.75rem;"><span>Plan Your Menu</span> <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">DEWAN AL-QASR</div>
+          <p data-i18n="footer.desc">A premier luxury wedding hall dedicated to creating unforgettable celebrations. Where elegance meets perfection.</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/dewanalqasr" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/dewanalqaser/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/96181610062" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer.links">Quick Links</h4>
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="venues.html" data-i18n="nav.venues">Venues</a></li>
+            <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+            <li><a href="gallery.html" data-i18n="nav.gallery">Gallery</a></li>
+            <li><a href="menus.html" data-i18n="nav.menus">Menus</a></li>
+            <li><a href="reviews.html" data-i18n="nav.reviews">Reviews</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.venues">Our Venues</h4>
+          <ul>
+            <li><a href="venues.html" data-i18n="venues.outdoor.title">Outdoor Venue</a></li>
+            <li><a href="venues.html" data-i18n="venues.indoor.title">Indoor Hall</a></li>
+            <li><a href="venues.html" data-i18n="venues.suhool.title">Al-Suhool Hall</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.contactinfo">Contact Info</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt gold-text"></i>&ensp;Khiara, West Bekaa</li>
+            <li><i class="fas fa-phone-alt gold-text"></i>&ensp;+961 81 610 062</li>
+            <li><i class="fas fa-envelope gold-text"></i>&ensp;<span data-i18n="footer.reservations">Reservations Required</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer.copyright">&copy; 2026 Dewan Al-Qasr. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+  
+  <script src="script.js"></script>
+  <script src="settings.js"></script>
+<a href="../../index.html#work" dir="ltr" style="position:fixed;bottom:12px;left:12px;background:#191a1ce8;color:#fff;padding:9px 15px;border-radius:30px;font:500 12px/1.3 Arial,sans-serif;box-shadow:0 3px 12px #0002;text-decoration:none;z-index:2147483646">← Omar Adila · Portfolio demo</a></body>
+</html>

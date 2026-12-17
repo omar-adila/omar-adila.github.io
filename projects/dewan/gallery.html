@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head><meta name="robots" content="noindex,nofollow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Dewan Al-Qasr</title>
+    <meta name="description" content="Explore the stunning gallery of Dewan Al-Qasr wedding hall in Khiara, Lebanon.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    (function(){
+      var t=localStorage.getItem('dewan_theme')||'dark';
+      var l=localStorage.getItem('dewan_lang')||'en';
+      var h=document.documentElement;
+      h.setAttribute('data-theme',t);
+      h.setAttribute('lang',l);
+      h.setAttribute('dir',l==='ar'?'rtl':'ltr');
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-logo">DEWAN AL-QASR</div>
+    <div class="preloader-bar"></div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">DEWAN <span>AL-QASR</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="venues.html" data-i18n="nav.venues">Venues</a>
+        <a href="services.html" data-i18n="nav.services">Services</a>
+        <a href="gallery.html" class="active-link" data-i18n="nav.gallery">Gallery</a>
+        <a href="menus.html" data-i18n="nav.menus">Menus</a>
+        <a href="reviews.html" data-i18n="nav.reviews">Reviews</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div class="nav-settings">
+        <button class="settings-btn" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-sun" id="themeIcon"></i>
+        </button>
+        <button class="settings-btn lang-btn" id="langToggle" aria-label="Toggle language">
+          <span id="langToggleText">عربي</span>
+        </button>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-bg"></div>
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <span class="label" data-i18n="gallery.label">Explore Our Venue</span>
+            <h1 data-i18n="gallery.title">Gallery</h1>
+            <p data-i18n="gallery.subtitle">Step inside and discover the elegance that awaits your celebration</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section-padding">
+        <div class="container">
+            <!-- Filter Tabs -->
+            <div class="gallery-tabs">
+                <button class="gallery-tab active" data-filter="all">
+                    <i class="fa-solid fa-gem"></i> <span data-i18n="gallery.filter.all">All Moments</span>
+                </button>
+                <button class="gallery-tab" data-filter="indoor">
+                    <i class="fa-solid fa-archway"></i> <span data-i18n="gallery.filter.indoor">Indoor Hall</span>
+                </button>
+                <button class="gallery-tab" data-filter="outdoor">
+                    <i class="fa-solid fa-tree"></i> <span data-i18n="gallery.filter.outdoor">Outdoor Venue</span>
+                </button>
+                <button class="gallery-tab" data-filter="suhool">
+                    <i class="fa-solid fa-water"></i> <span data-i18n="gallery.filter.suhool">Al-Suhool Hall</span>
+                </button>
+                <button class="gallery-tab" data-filter="fireworks">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i> <span data-i18n="gallery.filter.fireworks">Fireworks</span>
+                </button>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- 1. Fireworks / Palace facade -->
+                <div class="gallery-item reveal" data-category="fireworks outdoor">
+                    <img src="images/fireworks-palace.jpg" alt="Grand Fireworks over Dewan Al-Qasr Facade">
+                    <div class="overlay"><span>+</span></div>
+                </div>
+
+                <!-- 2. Indoor Ballroom Panorama -->
+                <div class="gallery-item reveal" data-category="indoor">
+                    <img src="images/venue-indoor.png" alt="Grand Indoor Ballroom & Crystal Chandeliers">
+                    <div class="overlay"><span>+</span></div>
+                </div>
+
+                <!-- 3. Outdoor Aerial Night Shot -->
+                <div class="gallery-item reveal" data-category="outdoor">
+                    <img src="images/venue-outdoor.jpg" alt="Aerial Drone View of Outdoor Venue">
+                    <div class="overlay"><span>+</span></div>
+                </div>
+
+                <!-- 4. Al-Suhool Pool & Mountain Setting -->
+                <div class="gallery-item reveal" data-category="suhool">
+                    <img src="images/venue-suhool.jpg" alt="Al-Suhool Venue by the Pool with Bekaa Mountain Views">
+                    <div class="overlay"><span>+</span></div>
+                </div>
+
+                <!-- 5. Indoor First Dance on Clouds -->
+                <div class="gallery-item reveal" data-category="indoor">
+                    <img src="images/hero-bg.png" alt="First Dance on Fog Clouds under Chandelier Cascade">
+                    <div class="overlay"><span>+</span></div>
+                </div>
+
+                <!-- 6. Outdoor Fireworks Waterfall Dance -->
+                <div class="gallery-item reveal" data-category="fireworks outdoor">
+                    <img src="images/fireworks-waterfall.jpg" alt="Sparkler Waterfall Pyro Curtain Dance">
+                    <div class="overlay"><span>+</span></div>
+                </div>
+
+                <!-- 7. Royal Gold Bride Portrait -->
+                <div class="gallery-item reveal" data-category="indoor">
+                    <img src="images/bride-royal-gold.png" alt="Royal Wedding Ballgown in the Ballroom">
+                    <div class="overlay"><span>+</span></div>
+                </div>
+
+                <!-- 8. Outdoor Grand Staircase Fireworks Entrance -->
+                <div class="gallery-item reveal" data-category="fireworks outdoor">
+                    <img src="images/fireworks-staircase.png" alt="Grand Staircase Entrance with Pyrotechnics">
+                    <div class="overlay"><span>+</span></div>
+                </div>
+
+                <!-- 9. Outdoor Bride & Groom Dance -->
+                <div class="gallery-item reveal" data-category="outdoor">
+                    <img src="images/outdoor-couple.jpg" alt="Bride and Groom on Floral Painted Dance Floor">
+                    <div class="overlay"><span>+</span></div>
+                </div>
+
+                <!-- 10. Indoor VIP Table with Candelabra -->
+                <div class="gallery-item reveal" data-category="indoor">
+                    <img src="images/dining-vip-candelabra.jpg" alt="VIP Banquet Mirror Table & Golden Candelabra">
+                    <div class="overlay"><span>+</span></div>
+                </div>
+
+                <!-- 11. Outdoor Festival Stage & Canopy -->
+                <div class="gallery-item reveal" data-category="outdoor">
+                    <img src="images/outdoor-celebration.png" alt="Outdoor Entertainment Stage & Greenery Canopy">
+                    <div class="overlay"><span>+</span></div>
+                </div>
+
+                <!-- 12. Kosha & Head Table Stage Design -->
+                <div class="gallery-item reveal" data-category="indoor">
+                    <img src="images/design-kosha.jpg" alt="Kosha Head Table with Floral Waterfall & #Love Neon">
+                    <div class="overlay"><span>+</span></div>
+                </div>
+
+                <!-- 13. Outdoor Banquet Tables with Floral Canopy -->
+                <div class="gallery-item reveal" data-category="outdoor">
+                    <img src="images/outdoor-tables.png" alt="Outdoor Reception Banquet Setup at Night">
+                    <div class="overlay"><span>+</span></div>
+                </div>
+
+                <!-- 14. Couple Portrait under Chandelier -->
+                <div class="gallery-item reveal" data-category="indoor">
+                    <img src="images/couple-portrait.jpg" alt="Bride and Groom Romantic Portrait">
+                    <div class="overlay"><span>+</span></div>
+                </div>
+
+                <!-- 15. Black Velvet & Gold Decor -->
+                <div class="gallery-item reveal" data-category="indoor">
+                    <img src="images/indoor-velvet-decor.jpg" alt="Black Velvet & Gold Ambient Decor">
+                    <div class="overlay"><span>+</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <img id="lightboxImg" src="" alt="">
+    </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">DEWAN AL-QASR</div>
+          <p data-i18n="footer.desc">A premier luxury wedding hall dedicated to creating unforgettable celebrations. Where elegance meets perfection.</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/dewanalqasr" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/dewanalqaser/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/96181610062" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer.links">Quick Links</h4>
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="venues.html" data-i18n="nav.venues">Venues</a></li>
+            <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+            <li><a href="gallery.html" data-i18n="nav.gallery">Gallery</a></li>
+            <li><a href="menus.html" data-i18n="nav.menus">Menus</a></li>
+            <li><a href="reviews.html" data-i18n="nav.reviews">Reviews</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.venues">Our Venues</h4>
+          <ul>
+            <li><a href="venues.html" data-i18n="venues.outdoor.title">Outdoor Venue</a></li>
+            <li><a href="venues.html" data-i18n="venues.indoor.title">Indoor Hall</a></li>
+            <li><a href="venues.html" data-i18n="venues.suhool.title">Al-Suhool Hall</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.contactinfo">Contact Info</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt gold-text"></i>&ensp;Khiara, West Bekaa</li>
+            <li><i class="fas fa-phone-alt gold-text"></i>&ensp;+961 81 610 062</li>
+            <li><i class="fas fa-envelope gold-text"></i>&ensp;<span data-i18n="footer.reservations">Reservations Required</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer.copyright">&copy; 2026 Dewan Al-Qasr. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+  
+  <script src="script.js"></script>
+  <script src="settings.js"></script>
+<a href="../../index.html#work" dir="ltr" style="position:fixed;bottom:12px;left:12px;background:#191a1ce8;color:#fff;padding:9px 15px;border-radius:30px;font:500 12px/1.3 Arial,sans-serif;box-shadow:0 3px 12px #0002;text-decoration:none;z-index:2147483646">← Omar Adila · Portfolio demo</a></body>
+</html>

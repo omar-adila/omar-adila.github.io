@@ -1,0 +1,1733 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark" data-lang="en">
+<head><meta name="robots" content="noindex,nofollow">
+  
+  <meta name="theme-color" content="#c9a84c" />
+  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MASSAAD طبلية</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Poppins:wght@300;400;600&family=Amiri:wght@400;700&display=swap" rel="stylesheet"/>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --gold: #c9a84c;
+      --gold-light: #e0be6a;
+      --dark: #1a1a1a;
+      --darker: #111;
+      --cream: #f0e6d3;
+      --copper: #b87333;
+      --olive: #808000;
+      --burgundy: #8b1a2b;
+      --teal: #2a8a7a;
+    }
+
+    /* ===== LIGHT THEME ===== */
+    [data-theme="light"] {
+      --gold: #b8941f;
+      --gold-light: #d4aa30;
+      --dark: #f5f0e8;
+      --darker: #ede6d6;
+      --cream: #2a2016;
+    }
+
+    [data-theme="light"] body {
+      background-color: var(--dark);
+      color: var(--cream);
+    }
+
+    [data-theme="light"] .cursor { background-color: var(--gold); }
+    [data-theme="light"] .cursor-follower { border-color: var(--gold); }
+    [data-theme="light"] .loader { background-color: var(--darker); }
+
+    [data-theme="light"] nav.scrolled {
+      background-color: rgba(237, 230, 214, 0.97);
+      box-shadow: 0 2px 30px rgba(0,0,0,0.08);
+    }
+
+    [data-theme="light"] .nav-links a { color: var(--cream); }
+    [data-theme="light"] .nav-links a:hover { color: var(--gold); }
+    [data-theme="light"] .hero h1 { color: var(--cream); }
+    [data-theme="light"] .hero-tagline { color: var(--cream); opacity: 0.6; }
+    [data-theme="light"] .hero-subtitle { color: var(--gold); }
+
+    [data-theme="light"] .btn-outline {
+      color: var(--cream);
+      border-color: rgba(42, 32, 22, 0.3);
+    }
+    [data-theme="light"] .btn-outline:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    [data-theme="light"] .marquee-section { background-color: var(--gold); }
+    [data-theme="light"] .about-content { background-color: var(--darker); }
+    [data-theme="light"] .about-content h2 { color: var(--cream); }
+    [data-theme="light"] .about-content p { color: #6b5c4c; }
+    [data-theme="light"] .features { background-color: var(--dark); }
+    [data-theme="light"] .feature { border-right-color: #d9d0c0; }
+    [data-theme="light"] .feature:hover { background-color: #e8e0d0; }
+    [data-theme="light"] .feature p { color: #7a6b5a; }
+    [data-theme="light"] .gallery-section { background-color: var(--darker); }
+    [data-theme="light"] .section-header h2 { color: var(--cream); }
+    [data-theme="light"] .cta-section p { color: #aaa; }
+    [data-theme="light"] .cta-section h2 { color: #fff; }
+
+    [data-theme="light"] footer {
+      background-color: var(--darker);
+      border-top-color: #d0c8b8;
+    }
+    [data-theme="light"] .footer-desc { color: #8a7b6a; }
+    [data-theme="light"] .footer-links a { color: #8a7b6a; }
+    [data-theme="light"] .footer-links a:hover { color: var(--cream); }
+    [data-theme="light"] .footer-info p { color: #8a7b6a; }
+
+    [data-theme="light"] .footer-bottom {
+      background-color: var(--darker);
+      border-top-color: #d0c8b8;
+      color: #a09080;
+    }
+
+    [data-theme="light"] .scroll-indicator span { color: var(--cream); }
+
+    [data-theme="light"] .floating-controls {
+      background: rgba(237, 230, 214, 0.95);
+      border-color: #d0c8b8;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+    }
+
+    [data-theme="light"] .control-btn {
+      background: rgba(42, 32, 22, 0.06);
+      color: var(--cream);
+    }
+    [data-theme="light"] .control-btn:hover {
+      background: var(--gold);
+      color: #fff;
+    }
+
+    [data-theme="light"] .gallery-overlay { background: rgba(237, 230, 214, 0.85); }
+    [data-theme="light"] .gallery-overlay-label { color: var(--cream); }
+
+    /* ===== BASE STYLES ===== */
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--dark);
+      color: var(--cream);
+      cursor: none;
+      overflow-x: hidden;
+    }
+
+    /* ===== CUSTOM CURSOR ===== */
+    .cursor {
+      width: 12px;
+      height: 12px;
+      background-color: var(--gold);
+      border-radius: 50%;
+      position: fixed;
+      pointer-events: none;
+      z-index: 9999;
+      transition: transform 0.15s ease;
+      mix-blend-mode: difference;
+    }
+
+    .cursor-follower {
+      width: 36px;
+      height: 36px;
+      border: 1px solid var(--gold);
+      border-radius: 50%;
+      position: fixed;
+      pointer-events: none;
+      z-index: 9998;
+      transition: all 0.1s ease;
+      opacity: 0.6;
+    }
+
+    /* ===== LOADER ===== */
+    .loader {
+      position: fixed;
+      inset: 0;
+      background-color: var(--darker);
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      transition: opacity 0.8s ease;
+    }
+
+    .loader-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 36px;
+      color: var(--gold);
+      letter-spacing: 6px;
+      opacity: 0;
+      animation: fadeInUp 0.8s ease forwards 0.3s;
+    }
+
+    .loader-line {
+      width: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin-top: 20px;
+      animation: lineGrow 1s ease forwards 0.8s;
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes lineGrow {
+      from { width: 0; }
+      to { width: 200px; }
+    }
+
+    /* ===== NAVBAR ===== */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 60px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      transition: all 0.4s ease;
+    }
+
+    nav.scrolled {
+      background-color: rgba(17, 17, 17, 0.95);
+      backdrop-filter: blur(10px);
+      padding: 16px 60px;
+      box-shadow: 0 2px 30px rgba(0,0,0,0.5);
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      color: var(--gold);
+      letter-spacing: 3px;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-links a {
+      color: var(--cream);
+      text-decoration: none;
+      margin-left: 30px;
+      font-size: 13px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding-bottom: 4px;
+      position: relative;
+      transition: all 0.3s ease;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 1px;
+      background-color: var(--gold);
+      transition: width 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+      text-shadow: 0 0 12px #c9a84caa;
+    }
+
+    .nav-links a:hover::after { width: 100%; }
+
+    .nav-links a.active {
+      color: var(--gold);
+      text-shadow: 0 0 10px #c9a84c88;
+    }
+    .nav-links a.active::after { width: 100%; }
+
+    /* ===== FLOATING CONTROLS (Theme + Language) ===== */
+    .floating-controls {
+      position: fixed;
+      right: 24px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 999;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 10px 8px;
+      background: rgba(17, 17, 17, 0.85);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(201, 168, 76, 0.15);
+      border-radius: 40px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+      transition: all 0.4s ease;
+    }
+
+    .floating-controls:hover {
+      border-color: rgba(201, 168, 76, 0.4);
+      box-shadow: 0 12px 48px rgba(201, 168, 76, 0.12);
+    }
+
+    .control-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(255,255,255,0.06);
+      color: var(--cream);
+      font-size: 16px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      position: relative;
+    }
+
+    .control-btn:hover {
+      background: var(--gold);
+      color: var(--darker);
+      transform: scale(1.12);
+      box-shadow: 0 4px 16px rgba(201, 168, 76, 0.35);
+    }
+
+    .control-btn .btn-tooltip {
+      position: absolute;
+      right: 54px;
+      background: rgba(0,0,0,0.9);
+      color: #fff;
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 11px;
+      letter-spacing: 1px;
+      white-space: nowrap;
+      opacity: 0;
+      transform: translateX(8px);
+      transition: all 0.3s ease;
+      pointer-events: none;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .control-btn .btn-tooltip::after {
+      content: '';
+      position: absolute;
+      right: -5px;
+      top: 50%;
+      transform: translateY(-50%);
+      border-left: 5px solid rgba(0,0,0,0.9);
+      border-top: 5px solid transparent;
+      border-bottom: 5px solid transparent;
+    }
+
+    .control-btn:hover .btn-tooltip {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    [dir="rtl"] .control-btn .btn-tooltip {
+      right: auto;
+      left: 54px;
+      transform: translateX(-8px);
+    }
+
+    [dir="rtl"] .control-btn .btn-tooltip::after {
+      right: auto;
+      left: -5px;
+      border-left: none;
+      border-right: 5px solid rgba(0,0,0,0.9);
+    }
+
+    [dir="rtl"] .control-btn:hover .btn-tooltip {
+      transform: translateX(0);
+    }
+
+    .control-divider {
+      width: 24px;
+      height: 1px;
+      background: rgba(201, 168, 76, 0.2);
+      margin: 2px auto;
+    }
+
+    .lang-btn {
+      font-family: 'Poppins', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      height: 100vh;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                  url('images/exterior-night.png') center/cover no-repeat;
+      transform: scale(1.1);
+      transition: transform 8s ease;
+    }
+
+    .hero-bg.zoomed { transform: scale(1); }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 1s ease 0.5s;
+    }
+
+    .hero-content.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .hero-subtitle {
+      font-size: 12px;
+      letter-spacing: 6px;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 90px;
+      color: var(--cream);
+      letter-spacing: 4px;
+      line-height: 1;
+    }
+
+    .hero h1 span {
+      font-family: 'Amiri', serif;
+      color: var(--gold);
+      font-size: 80px;
+    }
+
+    .hero-tagline {
+      font-size: 13px;
+      letter-spacing: 4px;
+      color: var(--cream);
+      opacity: 0.7;
+      margin-top: 20px;
+      text-transform: uppercase;
+    }
+
+    .hero-buttons {
+      margin-top: 50px;
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    /* Gold shimmer effect on hero title */
+    .shimmer {
+      background: linear-gradient(
+        110deg,
+        var(--gold) 0%,
+        var(--gold-light) 40%,
+        #fff 50%,
+        var(--gold-light) 60%,
+        var(--gold) 100%
+      );
+      background-size: 200% 100%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: shimmer 3s ease-in-out infinite;
+    }
+
+    @keyframes shimmer {
+      0% { background-position: 200% center; }
+      100% { background-position: -200% center; }
+    }
+
+    .btn {
+      padding: 16px 44px;
+      font-size: 12px;
+      letter-spacing: 3px;
+      font-family: 'Poppins', sans-serif;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: all 0.3s ease;
+      cursor: none;
+    }
+
+    .btn-primary {
+      background-color: var(--gold);
+      color: var(--darker);
+      font-weight: 600;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-primary::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+      transition: left 0.5s ease;
+    }
+
+    .btn-primary:hover::before { left: 100%; }
+
+    .btn-primary:hover {
+      background-color: #e0be6a;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(201, 168, 76, 0.3);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--cream);
+      border: 1px solid rgba(240, 230, 211, 0.5);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    .scroll-indicator {
+      position: absolute;
+      bottom: 40px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      opacity: 0.6;
+      animation: bounce 2s infinite;
+    }
+
+    .scroll-indicator span {
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--cream);
+    }
+
+    .scroll-indicator .line {
+      width: 1px;
+      height: 40px;
+      background: linear-gradient(var(--gold), transparent);
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(8px); }
+    }
+
+    /* ===== REVEAL ANIMATIONS ===== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.9s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-60px);
+      transition: all 0.9s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .reveal-left.visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(60px);
+      transition: all 0.9s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .reveal-right.visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    /* Staggered children animation */
+    .stagger-children > * {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .stagger-children.visible > *:nth-child(1) { transition-delay: 0.1s; opacity: 1; transform: translateY(0); }
+    .stagger-children.visible > *:nth-child(2) { transition-delay: 0.25s; opacity: 1; transform: translateY(0); }
+    .stagger-children.visible > *:nth-child(3) { transition-delay: 0.4s; opacity: 1; transform: translateY(0); }
+    .stagger-children.visible > *:nth-child(4) { transition-delay: 0.55s; opacity: 1; transform: translateY(0); }
+    .stagger-children.visible > *:nth-child(5) { transition-delay: 0.7s; opacity: 1; transform: translateY(0); }
+    .stagger-children.visible > *:nth-child(6) { transition-delay: 0.85s; opacity: 1; transform: translateY(0); }
+    .stagger-children.visible > *:nth-child(7) { transition-delay: 1.0s; opacity: 1; transform: translateY(0); }
+
+    /* ===== MARQUEE ===== */
+    .marquee-section {
+      background-color: var(--gold);
+      padding: 16px 0;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    .marquee-track {
+      display: inline-block;
+      animation: marquee 20s linear infinite;
+    }
+
+    .marquee-track span {
+      font-size: 12px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--darker);
+      font-weight: 600;
+      margin: 0 40px;
+    }
+
+    @keyframes marquee {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    /* ===== ABOUT ===== */
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 80vh;
+    }
+
+    .about-image {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .about-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 8s ease;
+    }
+
+    .about-image:hover img { transform: scale(1.05); }
+
+    /* Decorative gold corner accent */
+    .about-image::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      width: 80px;
+      height: 80px;
+      border-right: 3px solid var(--gold);
+      border-bottom: 3px solid var(--gold);
+      opacity: 0.6;
+      transition: all 0.4s ease;
+    }
+
+    .about-image:hover::after {
+      width: 120px;
+      height: 120px;
+      opacity: 1;
+    }
+
+    .about-content {
+      background-color: var(--darker);
+      padding: 100px 80px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .about-content .label {
+      font-size: 11px;
+      letter-spacing: 4px;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .about-content h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 48px;
+      color: var(--cream);
+      line-height: 1.2;
+      margin-bottom: 24px;
+    }
+
+    .about-content p {
+      font-size: 15px;
+      line-height: 1.9;
+      color: #aaa;
+      margin-bottom: 40px;
+    }
+
+    /* ===== FEATURES with varied colors ===== */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      background-color: var(--dark);
+    }
+
+    .feature {
+      padding: 80px 50px;
+      border-right: 1px solid #2a2a2a;
+      text-align: center;
+      transition: all 0.4s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .feature::before {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      transform: scaleX(0);
+      transition: transform 0.4s ease;
+    }
+
+    .feature:hover::before { transform: scaleX(1); }
+
+    .feature:nth-child(1)::before { background: linear-gradient(90deg, var(--copper), var(--gold)); }
+    .feature:nth-child(2)::before { background: linear-gradient(90deg, var(--burgundy), #d4456a); }
+    .feature:nth-child(3)::before { background: linear-gradient(90deg, var(--teal), #4acfb8); }
+
+    .feature:last-child { border-right: none; }
+    .feature:hover { background-color: #222; }
+
+    .feature-icon {
+      font-size: 48px;
+      margin-bottom: 20px;
+      display: block;
+      transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    .feature:hover .feature-icon { transform: scale(1.2) rotate(-5deg); }
+
+    .feature h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      margin-bottom: 12px;
+      transition: color 0.3s ease;
+    }
+
+    .feature:nth-child(1) h3 { color: var(--copper); }
+    .feature:nth-child(2) h3 { color: var(--burgundy); }
+    .feature:nth-child(3) h3 { color: var(--teal); }
+
+    [data-theme="light"] .feature:nth-child(1) h3 { color: #a06020; }
+    [data-theme="light"] .feature:nth-child(2) h3 { color: #9b2030; }
+    [data-theme="light"] .feature:nth-child(3) h3 { color: #1a7a6a; }
+
+    .feature p {
+      font-size: 13px;
+      color: #888;
+      line-height: 1.8;
+    }
+
+    /* ===== GALLERY ===== */
+    .gallery-section {
+      padding: 100px 60px;
+      background-color: var(--darker);
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .section-header .label {
+      font-size: 11px;
+      letter-spacing: 4px;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    .section-header h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 48px;
+      color: var(--cream);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-auto-rows: 280px;
+      gap: 16px;
+    }
+
+    .gallery-item {
+      overflow: hidden;
+      position: relative;
+      border-radius: 4px;
+    }
+
+    .gallery-item:first-child {
+      grid-row: span 2;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      min-height: 250px;
+      transition: transform 0.6s ease, filter 0.4s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.08);
+      filter: brightness(0.7);
+    }
+
+    /* Gallery hover overlay */
+    .gallery-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .gallery-item:hover .gallery-overlay { opacity: 1; }
+
+    .gallery-overlay-label {
+      color: #fff;
+      font-family: 'Playfair Display', serif;
+      font-size: 18px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      border: 1px solid rgba(255,255,255,0.4);
+      padding: 12px 24px;
+      transition: all 0.3s ease;
+    }
+
+    .gallery-item:hover .gallery-overlay-label {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    /* ===== STATS COUNTER ===== */
+    .stats-section {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      background: linear-gradient(135deg, var(--darker), #1e1608);
+      border-top: 1px solid rgba(201, 168, 76, 0.1);
+      border-bottom: 1px solid rgba(201, 168, 76, 0.1);
+    }
+
+    .stat-item {
+      padding: 60px 30px;
+      text-align: center;
+      border-right: 1px solid rgba(201, 168, 76, 0.08);
+      transition: all 0.3s ease;
+    }
+
+    .stat-item:last-child { border-right: none; }
+
+    .stat-item:hover { background: rgba(201, 168, 76, 0.03); }
+
+    .stat-number {
+      font-family: 'Playfair Display', serif;
+      font-size: 48px;
+      color: var(--gold);
+      margin-bottom: 8px;
+      line-height: 1;
+    }
+
+    .stat-label {
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #888;
+    }
+
+    [data-theme="light"] .stats-section {
+      background: linear-gradient(135deg, #f5f0e8, #ede6d6);
+      border-top-color: rgba(184, 148, 31, 0.15);
+      border-bottom-color: rgba(184, 148, 31, 0.15);
+    }
+    [data-theme="light"] .stat-item { border-right-color: rgba(184, 148, 31, 0.1); }
+    [data-theme="light"] .stat-label { color: #8a7b6a; }
+
+    /* ===== CTA ===== */
+    .cta-section {
+      padding: 120px 60px;
+      text-align: center;
+      background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+                  url('images/exterior-day.png') center/cover fixed no-repeat;
+    }
+
+    .cta-section .label {
+      font-size: 11px;
+      letter-spacing: 4px;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      display: block;
+    }
+
+    .cta-section h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 56px;
+      color: var(--cream);
+      margin-bottom: 16px;
+    }
+
+    .cta-section p {
+      color: #aaa;
+      font-size: 15px;
+      margin-bottom: 40px;
+    }
+
+    .cta-buttons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background-color: var(--darker);
+      padding: 60px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 40px;
+      border-top: 1px solid #222;
+    }
+
+    .footer-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 24px;
+      color: var(--gold);
+      letter-spacing: 2px;
+      margin-bottom: 16px;
+    }
+
+    .footer-desc {
+      font-size: 13px;
+      color: #666;
+      line-height: 1.8;
+    }
+
+    .footer-title {
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+
+    .footer-links a {
+      display: block;
+      color: #666;
+      text-decoration: none;
+      font-size: 13px;
+      margin-bottom: 10px;
+      transition: color 0.3s, padding-left 0.3s;
+    }
+
+    .footer-links a:hover {
+      color: var(--cream);
+      padding-left: 8px;
+    }
+
+    .footer-info p {
+      font-size: 13px;
+      color: #666;
+      margin-bottom: 10px;
+      line-height: 1.8;
+    }
+
+    .footer-bottom {
+      background-color: var(--darker);
+      text-align: center;
+      padding: 20px;
+      border-top: 1px solid #1a1a1a;
+      font-size: 12px;
+      color: #444;
+    }
+
+    /* ===== PARALLAX ===== */
+    .parallax-img {
+      transition: transform 0.1s linear;
+      will-change: transform;
+    }
+
+    /* ===== WHATSAPP FLOAT ===== */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      z-index: 999;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #25d366, #128c7e);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      animation: whatsappPulse 2s infinite;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.12) translateY(-4px);
+      box-shadow: 0 8px 30px rgba(37, 211, 102, 0.55);
+      animation: none;
+    }
+
+    .whatsapp-float svg {
+      width: 30px;
+      height: 30px;
+      fill: white;
+      transition: transform 0.3s ease;
+    }
+
+    .whatsapp-float:hover svg {
+      transform: rotate(-12deg) scale(1.1);
+    }
+
+    .whatsapp-float .tooltip {
+      position: absolute;
+      right: 72px;
+      background: rgba(0,0,0,0.85);
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 12px;
+      letter-spacing: 1px;
+      white-space: nowrap;
+      opacity: 0;
+      transform: translateX(10px);
+      transition: all 0.3s ease;
+      pointer-events: none;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .whatsapp-float .tooltip::after {
+      content: '';
+      position: absolute;
+      right: -6px;
+      top: 50%;
+      transform: translateY(-50%);
+      border-left: 6px solid rgba(0,0,0,0.85);
+      border-top: 6px solid transparent;
+      border-bottom: 6px solid transparent;
+    }
+
+    .whatsapp-float:hover .tooltip {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    [data-theme="light"] .whatsapp-float .tooltip {
+      background: rgba(42, 32, 22, 0.9);
+    }
+    [data-theme="light"] .whatsapp-float .tooltip::after {
+      border-left-color: rgba(42, 32, 22, 0.9);
+    }
+
+    @keyframes whatsappPulse {
+      0% { box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4); }
+      50% { box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4), 0 0 0 12px rgba(37, 211, 102, 0.08); }
+      100% { box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4), 0 0 0 24px rgba(37, 211, 102, 0); }
+    }
+
+    /* ===== LIGHTBOX ===== */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      background: rgba(0,0,0,0.92);
+      backdrop-filter: blur(20px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s ease;
+      cursor: none;
+    }
+
+    .lightbox.active {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .lightbox img {
+      max-width: 85vw;
+      max-height: 85vh;
+      object-fit: contain;
+      border-radius: 4px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+      transform: scale(0.9);
+      transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    .lightbox.active img { transform: scale(1); }
+
+    .lightbox-close {
+      position: absolute;
+      top: 30px;
+      right: 40px;
+      font-size: 32px;
+      color: #fff;
+      cursor: pointer;
+      opacity: 0.7;
+      transition: all 0.3s ease;
+      background: none;
+      border: none;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .lightbox-close:hover {
+      opacity: 1;
+      transform: rotate(90deg);
+      color: var(--gold);
+    }
+
+    /* ===== MOBILE ===== */
+    @media (max-width: 768px) {
+      nav {
+        padding: 16px 20px;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      nav.scrolled { padding: 12px 20px; }
+
+      .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        justify-content: center;
+      }
+
+      .nav-links a { margin-left: 0; font-size: 12px; }
+
+      .hero h1 { font-size: 42px; }
+      .hero h1 span { font-size: 38px; }
+
+      .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .btn { width: 220px; text-align: center; }
+
+      .about { grid-template-columns: 1fr; }
+      .about-image { height: 300px; }
+      .about-content { padding: 60px 30px; }
+      .about-content h2 { font-size: 32px; }
+
+      .features { grid-template-columns: 1fr; }
+      .feature { border-right: none; border-bottom: 1px solid #2a2a2a; }
+
+      .gallery-grid { grid-template-columns: 1fr 1fr; grid-auto-rows: 200px; }
+      .gallery-item:first-child { grid-row: span 1; }
+
+      .stats-section { grid-template-columns: 1fr 1fr; }
+      .stat-item { padding: 40px 20px; }
+      .stat-number { font-size: 36px; }
+
+      .cta-section { padding: 80px 30px; }
+      .cta-section h2 { font-size: 36px; }
+      .cta-buttons { flex-direction: column; align-items: center; }
+
+      footer { grid-template-columns: 1fr; padding: 40px 30px; }
+
+      .floating-controls {
+        right: 12px;
+        padding: 6px 6px;
+        gap: 4px;
+      }
+      .control-btn { width: 36px; height: 36px; font-size: 14px; }
+      .control-btn .btn-tooltip { display: none; }
+
+      .whatsapp-float {
+        width: 52px;
+        height: 52px;
+        bottom: 20px;
+        right: 20px;
+      }
+      .whatsapp-float svg { width: 26px; height: 26px; }
+      .whatsapp-float .tooltip { display: none; }
+
+      .cursor, .cursor-follower { display: none; }
+      body { cursor: auto; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-logo">MASSAAD <span style="font-family:'Amiri',serif;">طبلية</span></div>
+    <div class="loader-line"></div>
+  </div>
+
+  <!-- FLOATING CONTROLS (Theme + Language) -->
+  <div class="floating-controls" id="floatingControls">
+    <button class="control-btn" id="themeToggle" onclick="toggleTheme()" aria-label="Toggle theme">
+      <span id="themeIcon">🌙</span>
+      <span class="btn-tooltip" data-i18n-tooltip="theme">Dark / Light</span>
+    </button>
+    <div class="control-divider"></div>
+    <button class="control-btn lang-btn" id="langToggle" onclick="toggleLang()" aria-label="Toggle language">
+      <span id="langLabel">ع</span>
+      <span class="btn-tooltip" data-i18n-tooltip="lang">العربية</span>
+    </button>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="logo">MASSAAD <span style="font-family:'Amiri',serif; font-weight:700;">طبلية</span></div>
+    <div class="nav-links">
+      <a href="index.html" class="active" data-i18n="nav_home">Home</a>
+      <a href="menu.html" data-i18n="nav_menu">Menu</a>
+      <a href="order.html" data-i18n="nav_order">Order</a>
+      <a href="reservations.html" data-i18n="nav_reservations">Reservations</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-content" id="heroContent">
+      <p class="hero-subtitle" data-i18n="hero_subtitle">Est. Lebanon • Authentic Experience</p>
+      <h1>MASSAAD <span class="shimmer">طبلية</span></h1>
+      <p class="hero-tagline" data-i18n="hero_tagline">The Original Lebanese Tabliyeh Experience</p>
+      <div class="hero-buttons">
+        <a href="order.html" class="btn btn-primary" data-i18n="hero_btn_order">Order Now</a>
+        <a href="menu.html" class="btn btn-outline" data-i18n="hero_btn_menu">View Menu</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span data-i18n="scroll">Scroll</span>
+      <div class="line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <span data-i18n="marquee_1">Lebanese Cuisine</span>
+      <span>✦</span>
+      <span data-i18n="marquee_2">Authentic Tabliyeh</span>
+      <span>✦</span>
+      <span data-i18n="marquee_3">Fresh Ingredients</span>
+      <span>✦</span>
+      <span>طبلية MASSAAD</span>
+      <span>✦</span>
+      <span data-i18n="marquee_1">Lebanese Cuisine</span>
+      <span>✦</span>
+      <span data-i18n="marquee_2">Authentic Tabliyeh</span>
+      <span>✦</span>
+      <span data-i18n="marquee_3">Fresh Ingredients</span>
+      <span>✦</span>
+      <span>طبلية MASSAAD</span>
+      <span>✦</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <div class="about-image reveal-left">
+      <img src="images/food-tabliyeh-1.png" alt="Massaad Tabliyeh" class="parallax-img"/>
+    </div>
+    <div class="about-content reveal-right">
+      <span class="label" data-i18n="about_label">Our Story</span>
+      <h2 data-i18n="about_title">More Than Just a Restaurant</h2>
+      <p data-i18n="about_desc">MASSAAD طبلية is an experience rooted in the heart of Lebanese culture. Every dish is crafted with passion, tradition, and the finest local ingredients. From our legendary tabliyeh to our authentic mezze, every bite tells a story.</p>
+      <a href="menu.html" class="btn btn-outline" style="width:fit-content;" data-i18n="about_btn">Explore Menu</a>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features stagger-children" id="featuresSection">
+    <div class="feature">
+      <span class="feature-icon">🍽️</span>
+      <h3 data-i18n="feat_1_title">The Tabliyeh</h3>
+      <p data-i18n="feat_1_desc">Our signature wooden board experience, loaded with the finest Lebanese grills and mezze.</p>
+    </div>
+    <div class="feature">
+      <span class="feature-icon">🔥</span>
+      <h3 data-i18n="feat_2_title">Fresh Grills</h3>
+      <p data-i18n="feat_2_desc">Every piece of meat is marinated with authentic Lebanese spices and grilled to perfection.</p>
+    </div>
+    <div class="feature">
+      <span class="feature-icon">🌿</span>
+      <h3 data-i18n="feat_3_title">Local Ingredients</h3>
+      <p data-i18n="feat_3_desc">We source only the freshest local produce to bring you the true taste of Lebanon.</p>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-section reveal" id="statsSection">
+    <div class="stat-item">
+      <div class="stat-number" data-count="15">0</div>
+      <div class="stat-label" data-i18n="stat_1">Years of Tradition</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number" data-count="50">0</div>
+      <div class="stat-label" data-i18n="stat_2">Menu Items</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number" data-count="10000">0</div>
+      <div class="stat-label" data-i18n="stat_3">Happy Customers</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number" data-count="5">0</div>
+      <div class="stat-label" data-i18n="stat_4">Star Rating</div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery-section">
+    <div class="section-header reveal">
+      <span class="label" data-i18n="gallery_label">Visual Story</span>
+      <h2 data-i18n="gallery_title">A Feast for the Eyes</h2>
+    </div>
+    <div class="gallery-grid stagger-children" id="galleryGrid">
+      <div class="gallery-item" onclick="openLightbox(this)">
+        <img src="images/exterior-signage.png" alt="Massaad Exterior"/>
+        <div class="gallery-overlay"><span class="gallery-overlay-label" data-i18n="gal_view">View</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(this)">
+        <img src="images/food-tabliyeh-3.png" alt="Tabliyeh with Dips"/>
+        <div class="gallery-overlay"><span class="gallery-overlay-label" data-i18n="gal_view">View</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(this)">
+        <img src="images/interior-stone.png" alt="Massaad Interior"/>
+        <div class="gallery-overlay"><span class="gallery-overlay-label" data-i18n="gal_view">View</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(this)">
+        <img src="images/food-tabliyeh-2.png" alt="Tabliyeh Board"/>
+        <div class="gallery-overlay"><span class="gallery-overlay-label" data-i18n="gal_view">View</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(this)">
+        <img src="images/interior-window.png" alt="Massaad Dining Area"/>
+        <div class="gallery-overlay"><span class="gallery-overlay-label" data-i18n="gal_view">View</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(this)">
+        <img src="images/interior-terrace.png" alt="Massaad Terrace"/>
+        <div class="gallery-overlay"><span class="gallery-overlay-label" data-i18n="gal_view">View</span></div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(this)">
+        <img src="images/exterior-day.png" alt="Massaad Daytime"/>
+        <div class="gallery-overlay"><span class="gallery-overlay-label" data-i18n="gal_view">View</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section reveal">
+    <span class="label" data-i18n="cta_label">Ready to Dine?</span>
+    <h2 data-i18n="cta_title">Reserve Your Table</h2>
+    <p data-i18n="cta_desc">Join us for an unforgettable Lebanese experience</p>
+    <div class="cta-buttons">
+      <a href="reservations.html" class="btn btn-primary" data-i18n="cta_btn_book">Book a Table</a>
+      <a href="order.html" class="btn btn-outline" data-i18n="cta_btn_order">Order Online</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>
+      <div class="footer-logo">MASSAAD <span style="font-family:'Amiri',serif;">طبلية</span></div>
+      <p class="footer-desc" data-i18n="footer_desc">The original Lebanese Tabliyeh experience. Crafted with passion, served with pride.</p>
+    </div>
+    <div>
+      <div class="footer-title" data-i18n="footer_nav">Navigation</div>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="nav_home">Home</a>
+        <a href="menu.html" data-i18n="nav_menu">Menu</a>
+        <a href="order.html" data-i18n="footer_order_online">Order Online</a>
+        <a href="reservations.html" data-i18n="nav_reservations">Reservations</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-title" data-i18n="footer_visit">Visit Us</div>
+      <div class="footer-info">
+        <p>📍 <span data-i18n="footer_location">Lebanon</span></p>
+        <p>📞 +961 xx xxx xxx</p>
+        <p>🕐 <span data-i18n="footer_hours">Mon–Sun: 12PM – 12AM</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="footer-bottom">
+    <p>© 2025 MASSAAD طبلية. <span data-i18n="footer_rights">All rights reserved.</span></p>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+    <img id="lightboxImg" src="" alt="Gallery Image"/>
+  </div>
+
+  <!-- WHATSAPP FLOAT -->
+  
+
+  <script>
+    // ===== TRANSLATIONS =====
+    const translations = {
+      en: {
+        nav_home: 'Home',
+        nav_menu: 'Menu',
+        nav_order: 'Order',
+        nav_reservations: 'Reservations',
+        hero_subtitle: 'Est. Lebanon • Authentic Experience',
+        hero_tagline: 'The Original Lebanese Tabliyeh Experience',
+        hero_btn_order: 'Order Now',
+        hero_btn_menu: 'View Menu',
+        scroll: 'Scroll',
+        marquee_1: 'Lebanese Cuisine',
+        marquee_2: 'Authentic Tabliyeh',
+        marquee_3: 'Fresh Ingredients',
+        about_label: 'Our Story',
+        about_title: 'More Than Just a Restaurant',
+        about_desc: 'MASSAAD طبلية is an experience rooted in the heart of Lebanese culture. Every dish is crafted with passion, tradition, and the finest local ingredients. From our legendary tabliyeh to our authentic mezze, every bite tells a story.',
+        about_btn: 'Explore Menu',
+        feat_1_title: 'The Tabliyeh',
+        feat_1_desc: 'Our signature wooden board experience, loaded with the finest Lebanese grills and mezze.',
+        feat_2_title: 'Fresh Grills',
+        feat_2_desc: 'Every piece of meat is marinated with authentic Lebanese spices and grilled to perfection.',
+        feat_3_title: 'Local Ingredients',
+        feat_3_desc: 'We source only the freshest local produce to bring you the true taste of Lebanon.',
+        stat_1: 'Years of Tradition',
+        stat_2: 'Menu Items',
+        stat_3: 'Happy Customers',
+        stat_4: 'Star Rating',
+        gallery_label: 'Visual Story',
+        gallery_title: 'A Feast for the Eyes',
+        gal_view: 'View',
+        cta_label: 'Ready to Dine?',
+        cta_title: 'Reserve Your Table',
+        cta_desc: 'Join us for an unforgettable Lebanese experience',
+        cta_btn_book: 'Book a Table',
+        cta_btn_order: 'Order Online',
+        footer_desc: 'The original Lebanese Tabliyeh experience. Crafted with passion, served with pride.',
+        footer_nav: 'Navigation',
+        footer_order_online: 'Order Online',
+        footer_visit: 'Visit Us',
+        footer_location: 'Lebanon',
+        footer_hours: 'Mon–Sun: 12PM – 12AM',
+        footer_rights: 'All rights reserved.',
+        whatsapp_tooltip: 'Chat with us'
+      },
+      ar: {
+        nav_home: 'الرئيسية',
+        nav_menu: 'القائمة',
+        nav_order: 'طلب',
+        nav_reservations: 'الحجوزات',
+        hero_subtitle: 'لبنان • تجربة أصيلة',
+        hero_tagline: 'تجربة الطبلية اللبنانية الأصلية',
+        hero_btn_order: 'اطلب الآن',
+        hero_btn_menu: 'القائمة',
+        scroll: 'مرر',
+        marquee_1: 'المطبخ اللبناني',
+        marquee_2: 'الطبلية الأصيلة',
+        marquee_3: 'مكوّنات طازجة',
+        about_label: 'قصتنا',
+        about_title: 'أكثر من مجرد مطعم',
+        about_desc: 'طبلية مسعد هي تجربة متجذرة في قلب الثقافة اللبنانية. كل طبق يُحضّر بشغف وتقاليد عريقة وأجود المكوّنات المحلية. من طبليتنا الأسطورية إلى المازة الأصيلة، كل لقمة تحكي قصة.',
+        about_btn: 'تصفح القائمة',
+        feat_1_title: 'الطبلية',
+        feat_1_desc: 'تجربة لوح الخشب المميزة، محمّلة بأجود المشاوي اللبنانية والمازة.',
+        feat_2_title: 'مشاوي طازجة',
+        feat_2_desc: 'كل قطعة لحم متبّلة بالبهارات اللبنانية الأصيلة ومشوية على الفحم.',
+        feat_3_title: 'مكوّنات محلية',
+        feat_3_desc: 'نحصل على أطيب المنتجات المحلية الطازجة لنقدم لكم الطعم اللبناني الحقيقي.',
+        stat_1: 'سنوات من التقاليد',
+        stat_2: 'صنف في القائمة',
+        stat_3: 'زبون سعيد',
+        stat_4: 'تقييم نجوم',
+        gallery_label: 'قصة مرئية',
+        gallery_title: 'وليمة للعيون',
+        gal_view: 'عرض',
+        cta_label: 'جاهز للعشاء؟',
+        cta_title: 'احجز طاولتك',
+        cta_desc: 'انضم إلينا لتجربة لبنانية لا تُنسى',
+        cta_btn_book: 'احجز طاولة',
+        cta_btn_order: 'اطلب أونلاين',
+        footer_desc: 'تجربة الطبلية اللبنانية الأصلية. صُنعت بشغف، تُقدّم بفخر.',
+        footer_nav: 'التنقل',
+        footer_order_online: 'اطلب أونلاين',
+        footer_visit: 'زُرنا',
+        footer_location: 'لبنان',
+        footer_hours: 'الإثنين–الأحد: ١٢م – ١٢ص',
+        footer_rights: 'جميع الحقوق محفوظة.',
+        whatsapp_tooltip: 'تحدث معنا'
+      }
+    };
+
+    // ===== LANGUAGE TOGGLE =====
+    function toggleLang() {
+      const html = document.documentElement;
+      const currentLang = html.getAttribute('data-lang') || 'en';
+      const newLang = currentLang === 'en' ? 'ar' : 'en';
+
+      html.setAttribute('data-lang', newLang);
+      html.setAttribute('lang', newLang);
+      html.setAttribute('dir', newLang === 'ar' ? 'rtl' : 'ltr');
+
+      // Update label
+      document.getElementById('langLabel').textContent = newLang === 'en' ? 'ع' : 'EN';
+
+      // Update tooltip
+      const langTooltip = document.querySelector('[data-i18n-tooltip="lang"]');
+      if (langTooltip) langTooltip.textContent = newLang === 'en' ? 'العربية' : 'English';
+
+      // Translate all elements
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[newLang][key]) {
+          el.textContent = translations[newLang][key];
+        }
+      });
+
+      localStorage.setItem('massaad-lang', newLang);
+
+      // Adjust floating controls position for RTL
+      const controls = document.getElementById('floatingControls');
+      if (newLang === 'ar') {
+        controls.style.right = 'auto';
+        controls.style.left = '24px';
+      } else {
+        controls.style.right = '24px';
+        controls.style.left = 'auto';
+      }
+    }
+
+    // ===== THEME TOGGLE =====
+    function toggleTheme() {
+      const html = document.documentElement;
+      const currentTheme = html.getAttribute('data-theme');
+      const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+      html.setAttribute('data-theme', newTheme);
+      localStorage.setItem('massaad-theme', newTheme);
+
+      // Update icon
+      document.getElementById('themeIcon').textContent = newTheme === 'dark' ? '🌙' : '☀️';
+
+      // Update tooltip
+      const themeTooltip = document.querySelector('[data-i18n-tooltip="theme"]');
+      if (themeTooltip) themeTooltip.textContent = newTheme === 'dark' ? 'Dark / Light' : 'Light / Dark';
+    }
+
+    // ===== LOAD SAVED PREFERENCES =====
+    (function() {
+      const savedTheme = localStorage.getItem('massaad-theme') || 'dark';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      document.getElementById('themeIcon').textContent = savedTheme === 'dark' ? '🌙' : '☀️';
+
+      const savedLang = localStorage.getItem('massaad-lang') || 'en';
+      if (savedLang === 'ar') {
+        // Defer so DOM is ready
+        setTimeout(() => toggleLang(), 100);
+      }
+    })();
+
+    window.toggleTheme = toggleTheme;
+    window.toggleLang = toggleLang;
+
+    // ===== LOADER =====
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        const loader = document.getElementById('loader');
+        loader.style.opacity = '0';
+        setTimeout(() => loader.style.display = 'none', 800);
+      }, 1800);
+    });
+
+    // ===== HERO ANIMATIONS =====
+    setTimeout(() => {
+      document.getElementById('heroBg').classList.add('zoomed');
+      document.getElementById('heroContent').classList.add('visible');
+    }, 2000);
+
+    // ===== NAVBAR SCROLL with parallax =====
+    let ticking = false;
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        requestAnimationFrame(() => {
+          const navbar = document.getElementById('navbar');
+          const scrollY = window.scrollY;
+
+          if (scrollY > 50) {
+            navbar.classList.add('scrolled');
+          } else {
+            navbar.classList.remove('scrolled');
+          }
+
+          // Parallax for about image
+          const aboutImg = document.querySelector('.about-image .parallax-img');
+          if (aboutImg) {
+            const rect = aboutImg.getBoundingClientRect();
+            if (rect.top < window.innerHeight && rect.bottom > 0) {
+              const offset = (rect.top / window.innerHeight) * 30;
+              aboutImg.style.transform = `translateY(${offset}px) scale(1.05)`;
+            }
+          }
+
+          ticking = false;
+        });
+        ticking = true;
+      }
+    });
+
+    // ===== SCROLL REVEAL (all variants) =====
+    const reveals = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .stagger-children');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+
+          // Trigger counter animation for stats
+          if (entry.target.id === 'statsSection') {
+            animateCounters();
+          }
+        }
+      });
+    }, { threshold: 0.15 });
+
+    reveals.forEach(el => observer.observe(el));
+
+    // ===== COUNTER ANIMATION =====
+    let countersAnimated = false;
+    function animateCounters() {
+      if (countersAnimated) return;
+      countersAnimated = true;
+
+      document.querySelectorAll('.stat-number[data-count]').forEach(counter => {
+        const target = parseInt(counter.getAttribute('data-count'));
+        const duration = 2000;
+        const step = target / (duration / 16);
+        let current = 0;
+
+        const update = () => {
+          current += step;
+          if (current >= target) {
+            counter.textContent = target >= 1000 ? target.toLocaleString() + '+' : target + (target === 5 ? '★' : '+');
+            return;
+          }
+          counter.textContent = Math.floor(current).toLocaleString();
+          requestAnimationFrame(update);
+        };
+        requestAnimationFrame(update);
+      });
+    }
+
+    // ===== LIGHTBOX =====
+    function openLightbox(item) {
+      const img = item.querySelector('img');
+      const lightbox = document.getElementById('lightbox');
+      document.getElementById('lightboxImg').src = img.src;
+      lightbox.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      const lightbox = document.getElementById('lightbox');
+      lightbox.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+
+    window.openLightbox = openLightbox;
+    window.closeLightbox = closeLightbox;
+
+    // ===== CUSTOM CURSOR =====
+    const cursor = document.getElementById('cursor');
+    const follower = document.getElementById('cursorFollower');
+
+    if (cursor && follower) {
+      document.addEventListener('mousemove', (e) => {
+        cursor.style.left = e.clientX - 6 + 'px';
+        cursor.style.top = e.clientY - 6 + 'px';
+        setTimeout(() => {
+          follower.style.left = e.clientX - 18 + 'px';
+          follower.style.top = e.clientY - 18 + 'px';
+        }, 80);
+      });
+
+      document.querySelectorAll('a, button, .gallery-item').forEach(el => {
+        el.addEventListener('mouseenter', () => {
+          cursor.style.transform = 'scale(2)';
+          follower.style.transform = 'scale(1.5)';
+        });
+        el.addEventListener('mouseleave', () => {
+          cursor.style.transform = 'scale(1)';
+          follower.style.transform = 'scale(1)';
+        });
+      });
+    }
+
+    // ===== TILT EFFECT on features =====
+    document.querySelectorAll('.feature').forEach(card => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+        const rotateX = ((y - centerY) / centerY) * -4;
+        const rotateY = ((x - centerX) / centerX) * 4;
+        card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0)';
+      });
+    });
+  </script>
+
+<a href="../../index.html#work" dir="ltr" style="position:fixed;bottom:12px;left:12px;background:#191a1ce8;color:#fff;padding:9px 15px;border-radius:30px;font:500 12px/1.3 Arial,sans-serif;box-shadow:0 3px 12px #0002;text-decoration:none;z-index:2147483646">← Omar Adila · Portfolio demo</a></body>
+</html>

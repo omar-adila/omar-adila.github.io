@@ -1,0 +1,453 @@
+<!doctype html><html lang='ar' dir='rtl'><head><meta name="robots" content="noindex,nofollow"><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Rimas Sweets · Design demo</title><link rel='stylesheet' href='assets/css/tokens.css'><link rel='stylesheet' href='assets/css/home.css'><link rel='stylesheet' href='assets/css/journey.css'> <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&amp;family=Nunito:wght@400;600;700;800;900&amp;family=Baloo+Bhaijaan+2:wght@400;600;700;800&amp;display=swap">
+ <style>
+ body{margin:0;font-family:var(--rp-sans);background:var(--rp-cream);color:#4d201b}
+ .demoNav{display:flex;align-items:center;justify-content:center;gap:clamp(12px,4vw,70px);padding:10px 5%;font-weight:800;font-size:clamp(13px,1.15vw,18px)}
+ .demoNav a{color:#6c1c2d;text-decoration:none}
+ .demoNav a:hover{text-decoration:underline}
+ .demoNav img{display:block;width:clamp(68px,10vw,114px)}
+ .demoNav a:first-child{margin-inline-end:auto}
+ .catalog{max-width:1200px;margin:auto;padding:3vw 6vw}
+ .catalog h2{font:600 clamp(33px,4vw,72px) var(--rp-display);margin:1em 0 .2em}
+ .packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(180px,40%),1fr));gap:12px}
+ .packs img{width:100%;height:clamp(130px,18vw,260px);object-fit:contain;transition:transform .6s}
+ .packs img:hover{transform:translateY(-5px) rotate(-4deg)}
+ .demoFoot{background:#511528;padding:35px 5%;text-align:center}
+ .demoFoot a{color:white}
+ </style></head><body class="rimas-polish">
+ <nav class="demoNav"><a href="index-ar.html"><img src="assets/img/logo.webp" alt="Rimas"></a>
+ <a href="range-ar.html">حلوياتنا</a>
+ <a href="journey-ar.html">رحلتنا</a>
+ <a href="index.html">EN</a></nav>
+ <main id="rimas-home" class="rp" tabindex="-1">
+
+	<section class="rp-hero" aria-labelledby="rp-hero-title">
+		<div class="rp-hero__bg" aria-hidden="true"></div>
+		<div class="rp-hero__light" aria-hidden="true"></div>
+		<div class="rp-hero__bits" aria-hidden="true"></div>
+
+		<div class="rp-hero__inner">
+			<div class="rp-hero__copy rp-hero__copy--1">
+				<p class="rp-eyebrow rp-hero__eyebrow">حلويات ريماس &middot; مجدل عنجر، لبنان</p>
+				<h1 id="rp-hero-title" class="rp-hero__title" data-split>طعمة لبنانية<br> <em>بكل لقمة.</em></h1>
+				<p class="rp-hero__lead">كيك، كب كيك محشي، براونيز، معمول وحلويات عربية. منخبزها بالبقاع ومنغلّفها لكل مناسبة.</p>
+				<div class="rp-hero__ctas">
+					<a class="rp-btn rp-btn--gold" href="#rp-showcase">اكتشف حلوياتنا</a>
+					<a class="rp-btn rp-btn--ghost" href="#rp-contact">احكي معنا</a>
+				</div>
+			</div>
+
+			<div class="rp-hero__copy rp-hero__copy--2">
+				<p class="rp-eyebrow">عيلة وحدة من الحلويات</p>
+				<p class="rp-hero__title rp-hero__title--2">ستّ تشكيلات.<br> <em>وطعمة ريماس وحدة.</em></p>
+				<p class="rp-hero__lead">من الكب كيك المحشي للحلويات العربية، كل باكيت فيه نفس الاهتمام.</p>
+				<div class="rp-hero__ctas"><a class="rp-btn rp-btn--gold" href="#rp-showcase">شوف التشكيلة</a></div>
+			</div>
+
+			<div class="rp-hero__stage" aria-hidden="true">
+				<div class="rp-hero__halo"></div>
+				<div class="rp-hero__ring"><span></span></div>
+				<span class="rp-hero__burst"></span>
+				<div class="rp-hero__orbit">
+											<div class="rp-hero__fan" style="--fx:-118%;--fy:-6%;--fr:-15deg">
+							<img src="assets/img/cup-blackberry.webp" alt="" width="690" height="850" decoding="async">
+						</div>
+											<div class="rp-hero__fan" style="--fx:116%;--fy:-10%;--fr:13deg">
+							<img src="assets/img/dates-extra.webp" alt="" width="690" height="850" decoding="async">
+						</div>
+											<div class="rp-hero__fan" style="--fx:-86%;--fy:34%;--fr:-8deg">
+							<img src="assets/img/cake-chocolate.webp" alt="" width="690" height="850" decoding="async">
+						</div>
+											<div class="rp-hero__fan" style="--fx:88%;--fy:32%;--fr:9deg">
+							<img src="assets/img/cup-strawberry.webp" alt="" width="690" height="850" decoding="async">
+						</div>
+									</div>
+				<div class="rp-hero__main">
+					<div class="rp-hero__float">
+													<img class="rp-hero__depth" style="--d:6" src="assets/img/brownie.webp" alt="" width="651" height="813" decoding="async">
+													<img class="rp-hero__depth" style="--d:5" src="assets/img/brownie.webp" alt="" width="651" height="813" decoding="async">
+													<img class="rp-hero__depth" style="--d:4" src="assets/img/brownie.webp" alt="" width="651" height="813" decoding="async">
+													<img class="rp-hero__depth" style="--d:3" src="assets/img/brownie.webp" alt="" width="651" height="813" decoding="async">
+													<img class="rp-hero__depth" style="--d:2" src="assets/img/brownie.webp" alt="" width="651" height="813" decoding="async">
+													<img class="rp-hero__depth" style="--d:1" src="assets/img/brownie.webp" alt="" width="651" height="813" decoding="async">
+												<img class="rp-hero__face" src="assets/img/brownie.webp" alt="" width="651" height="813" fetchpriority="high" decoding="async">
+						<span class="rp-hero__sheen" style="--mask:url('assets/img/brownie.webp')"></span>
+					</div>
+				</div>
+				<div class="rp-hero__shadow"></div>
+			</div>
+		</div>
+
+		<div class="rp-scroll-cue" aria-hidden="true"><span></span>انزل</div>
+	</section>
+
+	<div class="rp-marquee" aria-hidden="true">
+		<div class="rp-marquee__track">
+												<span lang="ar">مذاق طيّب، اختيار موفّق</span><i>&#10022;</i>
+								<span lang="en">Made in Lebanon</span><i>&#10022;</i>
+				<span lang="fr">Fabriqué au Liban</span><i>&#10022;</i>
+				<span lang="ar">صُنع في لبنان</span><i>&#10022;</i>
+												<span lang="ar">مذاق طيّب، اختيار موفّق</span><i>&#10022;</i>
+								<span lang="en">Made in Lebanon</span><i>&#10022;</i>
+				<span lang="fr">Fabriqué au Liban</span><i>&#10022;</i>
+				<span lang="ar">صُنع في لبنان</span><i>&#10022;</i>
+												<span lang="ar">مذاق طيّب، اختيار موفّق</span><i>&#10022;</i>
+								<span lang="en">Made in Lebanon</span><i>&#10022;</i>
+				<span lang="fr">Fabriqué au Liban</span><i>&#10022;</i>
+				<span lang="ar">صُنع في لبنان</span><i>&#10022;</i>
+												<span lang="ar">مذاق طيّب، اختيار موفّق</span><i>&#10022;</i>
+								<span lang="en">Made in Lebanon</span><i>&#10022;</i>
+				<span lang="fr">Fabriqué au Liban</span><i>&#10022;</i>
+				<span lang="ar">صُنع في لبنان</span><i>&#10022;</i>
+					</div>
+	</div>
+
+			<section id="rimas-today" class="rp-intro rp-intro--icing rp-intro--numbers rp-silk" aria-label="عن ريماس">
+						<div class="rp-nums notranslate" translate="no" data-nums>
+			<p class="rp-nums__eyebrow">ريماس اليوم</p>
+			<ul class="rp-nums__list">
+									<li class="rp-nums__item">
+						<i class="rp-silk__rule" aria-hidden="true"></i>												<strong class="rp-nums__n" data-count="6" data-suffix="">6</strong>
+						<span class="rp-nums__label">تشكيلات حلويات</span>
+					</li>
+									<li class="rp-nums__item">
+						<i class="rp-silk__rule" aria-hidden="true"></i>												<strong class="rp-nums__n" data-count="100" data-suffix="%">100%</strong>
+						<span class="rp-nums__label">مخبوز بمجدل عنجر</span>
+					</li>
+							</ul>
+		</div>
+						<svg class="rp-drips" viewBox="0 0 1440 240" preserveAspectRatio="xMidYMin slice" aria-hidden="true" focusable="false">
+			<defs>
+				<linearGradient id="rp-choc-round" x1="0" x2="1" y1="0" y2="0">
+					<stop offset="0" stop-color="#0d0402"/><stop offset=".35" stop-color="#2b130a"/><stop offset=".55" stop-color="#22100a"/><stop offset="1" stop-color="#0a0301"/>
+				</linearGradient>
+				<linearGradient id="rp-choc-neck" x1="0" x2="0" y1="0" y2="1">
+					<stop offset="0" stop-color="#1d0c06"/><stop offset=".35" stop-color="#1d0c06" stop-opacity="0"/>
+				</linearGradient>
+			</defs>
+			<g class="rp-drips__all"><g class="rp-drip" data-x="40" data-top="30" data-len="72" data-extra="66"><path class="rp-drip__neck" d="M13.4 24 C23.4 24 23.4 47.9 26.5 69.4 L26.5 101.6 L53.5 101.6 L53.5 69.4 C56.6 47.9 56.6 24 66.6 24 Z"/><path class="rp-drip__blend" d="M13.4 24 C23.4 24 23.4 47.9 26.5 69.4 L26.5 101.6 L53.5 101.6 L53.5 69.4 C56.6 47.9 56.6 24 66.6 24 Z"/><g class="rp-drip__tip"><ellipse cx="40.0" cy="101.6" rx="18.8" ry="21.1"/><ellipse class="rp-drip__shine" cx="32.9" cy="95.9" rx="3.4" ry="7.9"/></g></g><ellipse class="rp-droplet" cx="40.0" cy="141.6" rx="7.9" ry="9.5"/><g class="rp-drip" data-x="149" data-top="30" data-len="99" data-extra="37"><path class="rp-drip__neck" d="M125.8 24 C135.8 24 135.8 54.7 136.8 84.4 L136.8 129.0 L160.5 129.0 L160.5 84.4 C161.4 54.7 161.4 24 171.4 24 Z"/><path class="rp-drip__blend" d="M125.8 24 C135.8 24 135.8 54.7 136.8 84.4 L136.8 129.0 L160.5 129.0 L160.5 84.4 C161.4 54.7 161.4 24 171.4 24 Z"/><g class="rp-drip__tip"><ellipse cx="148.6" cy="129.0" rx="16.4" ry="18.4"/><ellipse class="rp-drip__shine" cx="142.4" cy="124.0" rx="3.0" ry="6.9"/></g></g><ellipse class="rp-droplet" cx="148.6" cy="163.9" rx="6.9" ry="8.3"/><g class="rp-drip" data-x="266" data-top="30" data-len="109" data-extra="60"><path class="rp-drip__neck" d="M246.1 24 C256.1 24 256.1 57.2 256.5 89.8 L256.5 138.7 L275.8 138.7 L275.8 89.8 C276.3 57.2 276.3 24 286.3 24 Z"/><path class="rp-drip__blend" d="M246.1 24 C256.1 24 256.1 57.2 256.5 89.8 L256.5 138.7 L275.8 138.7 L275.8 89.8 C276.3 57.2 276.3 24 286.3 24 Z"/><g class="rp-drip__tip"><ellipse cx="266.2" cy="138.7" rx="13.4" ry="15.1"/><ellipse class="rp-drip__shine" cx="261.1" cy="134.6" rx="2.4" ry="5.6"/></g></g><g class="rp-drip" data-x="397" data-top="30" data-len="91" data-extra="47"><path class="rp-drip__neck" d="M376.7 24 C386.7 24 386.7 52.9 387.1 80.3 L387.1 121.5 L407.5 121.5 L407.5 80.3 C407.9 52.9 407.9 24 417.9 24 Z"/><path class="rp-drip__blend" d="M376.7 24 C386.7 24 386.7 52.9 387.1 80.3 L387.1 121.5 L407.5 121.5 L407.5 80.3 C407.9 52.9 407.9 24 417.9 24 Z"/><g class="rp-drip__tip"><ellipse cx="397.3" cy="121.5" rx="14.2" ry="15.9"/><ellipse class="rp-drip__shine" cx="391.9" cy="117.2" rx="2.6" ry="6.0"/></g></g><g class="rp-drip" data-x="493" data-top="30" data-len="62" data-extra="69"><path class="rp-drip__neck" d="M467.0 24 C477.0 24 477.0 45.5 479.9 64.1 L479.9 92.0 L505.5 92.0 L505.5 64.1 C508.4 45.5 508.4 24 518.4 24 Z"/><path class="rp-drip__blend" d="M467.0 24 C477.0 24 477.0 45.5 479.9 64.1 L479.9 92.0 L505.5 92.0 L505.5 64.1 C508.4 45.5 508.4 24 518.4 24 Z"/><g class="rp-drip__tip"><ellipse cx="492.7" cy="92.0" rx="17.8" ry="19.9"/><ellipse class="rp-drip__shine" cx="486.0" cy="86.6" rx="3.2" ry="7.5"/></g></g><g class="rp-drip" data-x="581" data-top="30" data-len="37" data-extra="26"><path class="rp-drip__neck" d="M559.7 24 C569.7 24 569.7 39.4 570.8 50.6 L570.8 67.5 L590.8 67.5 L590.8 50.6 C592.0 39.4 592.0 24 602.0 24 Z"/><path class="rp-drip__blend" d="M559.7 24 C569.7 24 569.7 39.4 570.8 50.6 L570.8 67.5 L590.8 67.5 L590.8 50.6 C592.0 39.4 592.0 24 602.0 24 Z"/><g class="rp-drip__tip"><ellipse cx="580.8" cy="67.5" rx="13.9" ry="15.5"/><ellipse class="rp-drip__shine" cx="575.5" cy="63.3" rx="2.5" ry="5.8"/></g></g><g class="rp-drip" data-x="694" data-top="30" data-len="86" data-extra="53"><path class="rp-drip__neck" d="M676.5 24 C686.5 24 686.5 51.5 686.3 77.2 L686.3 115.8 L701.0 115.8 L701.0 77.2 C700.7 51.5 700.7 24 710.7 24 Z"/><path class="rp-drip__blend" d="M676.5 24 C686.5 24 686.5 51.5 686.3 77.2 L686.3 115.8 L701.0 115.8 L701.0 77.2 C700.7 51.5 700.7 24 710.7 24 Z"/><g class="rp-drip__tip"><ellipse cx="693.6" cy="115.8" rx="10.2" ry="11.4"/><ellipse class="rp-drip__shine" cx="689.7" cy="112.8" rx="1.8" ry="4.3"/></g></g><ellipse class="rp-droplet" cx="693.6" cy="137.5" rx="4.3" ry="5.1"/><g class="rp-drip" data-x="800" data-top="30" data-len="29" data-extra="36"><path class="rp-drip__neck" d="M773.9 24 C783.9 24 783.9 37.3 784.0 46.1 L784.0 59.3 L816.8 59.3 L816.8 46.1 C817.0 37.3 817.0 24 827.0 24 Z"/><path class="rp-drip__blend" d="M773.9 24 C783.9 24 783.9 37.3 784.0 46.1 L784.0 59.3 L816.8 59.3 L816.8 46.1 C817.0 37.3 817.0 24 827.0 24 Z"/><g class="rp-drip__tip"><ellipse cx="800.4" cy="59.3" rx="22.7" ry="25.5"/><ellipse class="rp-drip__shine" cx="791.8" cy="52.5" rx="4.1" ry="9.6"/></g></g><g class="rp-drip" data-x="927" data-top="30" data-len="56" data-extra="55"><path class="rp-drip__neck" d="M900.5 24 C910.5 24 910.5 44.0 910.7 60.8 L910.7 85.9 L943.4 85.9 L943.4 60.8 C943.6 44.0 943.6 24 953.6 24 Z"/><path class="rp-drip__blend" d="M900.5 24 C910.5 24 910.5 44.0 910.7 60.8 L910.7 85.9 L943.4 85.9 L943.4 60.8 C943.6 44.0 943.6 24 953.6 24 Z"/><g class="rp-drip__tip"><ellipse cx="927.0" cy="85.9" rx="22.7" ry="25.4"/><ellipse class="rp-drip__shine" cx="918.4" cy="79.1" rx="4.1" ry="9.5"/></g></g><g class="rp-drip" data-x="1001" data-top="30" data-len="22" data-extra="36"><path class="rp-drip__neck" d="M983.4 24 C993.4 24 993.4 35.4 994.5 41.9 L994.5 51.6 L1007.6 51.6 L1007.6 41.9 C1008.8 35.4 1008.8 24 1018.8 24 Z"/><path class="rp-drip__blend" d="M983.4 24 C993.4 24 993.4 35.4 994.5 41.9 L994.5 51.6 L1007.6 51.6 L1007.6 41.9 C1008.8 35.4 1008.8 24 1018.8 24 Z"/><g class="rp-drip__tip"><ellipse cx="1001.1" cy="51.6" rx="9.1" ry="10.2"/><ellipse class="rp-drip__shine" cx="997.6" cy="48.8" rx="1.6" ry="3.8"/></g></g><g class="rp-drip" data-x="1106" data-top="30" data-len="95" data-extra="49"><path class="rp-drip__neck" d="M1079.5 24 C1089.5 24 1089.5 53.8 1090.0 82.3 L1090.0 125.0 L1121.9 125.0 L1121.9 82.3 C1122.5 53.8 1122.5 24 1132.5 24 Z"/><path class="rp-drip__blend" d="M1079.5 24 C1089.5 24 1089.5 53.8 1090.0 82.3 L1090.0 125.0 L1121.9 125.0 L1121.9 82.3 C1122.5 53.8 1122.5 24 1132.5 24 Z"/><g class="rp-drip__tip"><ellipse cx="1106.0" cy="125.0" rx="22.2" ry="24.8"/><ellipse class="rp-drip__shine" cx="1097.5" cy="118.4" rx="4.0" ry="9.3"/></g></g><ellipse class="rp-droplet" cx="1106.0" cy="172.3" rx="9.3" ry="11.2"/><g class="rp-drip" data-x="1199" data-top="30" data-len="80" data-extra="47"><path class="rp-drip__neck" d="M1177.9 24 C1187.9 24 1187.9 49.9 1189.7 73.8 L1189.7 109.7 L1207.4 109.7 L1207.4 73.8 C1209.2 49.9 1209.2 24 1219.2 24 Z"/><path class="rp-drip__blend" d="M1177.9 24 C1187.9 24 1187.9 49.9 1189.7 73.8 L1189.7 109.7 L1207.4 109.7 L1207.4 73.8 C1209.2 49.9 1209.2 24 1219.2 24 Z"/><g class="rp-drip__tip"><ellipse cx="1198.5" cy="109.7" rx="12.2" ry="13.7"/><ellipse class="rp-drip__shine" cx="1193.9" cy="106.1" rx="2.2" ry="5.1"/></g></g><g class="rp-drip" data-x="1278" data-top="30" data-len="29" data-extra="54"><path class="rp-drip__neck" d="M1253.4 24 C1263.4 24 1263.4 37.1 1263.3 45.7 L1263.3 58.5 L1292.5 58.5 L1292.5 45.7 C1292.4 37.1 1292.4 24 1302.4 24 Z"/><path class="rp-drip__blend" d="M1253.4 24 C1263.4 24 1263.4 37.1 1263.3 45.7 L1263.3 58.5 L1292.5 58.5 L1292.5 45.7 C1292.4 37.1 1292.4 24 1302.4 24 Z"/><g class="rp-drip__tip"><ellipse cx="1277.9" cy="58.5" rx="20.2" ry="22.7"/><ellipse class="rp-drip__shine" cx="1270.2" cy="52.5" rx="3.6" ry="8.5"/></g></g><g class="rp-drip" data-x="1382" data-top="30" data-len="19" data-extra="39"><path class="rp-drip__neck" d="M1363.8 24 C1373.8 24 1373.8 34.6 1374.2 40.2 L1374.2 48.6 L1390.3 48.6 L1390.3 40.2 C1390.7 34.6 1390.7 24 1400.7 24 Z"/><path class="rp-drip__blend" d="M1363.8 24 C1373.8 24 1373.8 34.6 1374.2 40.2 L1374.2 48.6 L1390.3 48.6 L1390.3 40.2 C1390.7 34.6 1390.7 24 1400.7 24 Z"/><g class="rp-drip__tip"><ellipse cx="1382.3" cy="48.6" rx="11.2" ry="12.5"/><ellipse class="rp-drip__shine" cx="1378.0" cy="45.2" rx="2.0" ry="4.7"/></g></g></g>
+			<path class="rp-drips__body" d="M0 0 H1440 V30 Q1405 36.3 1370 30.0 Q1344 24.9 1317 30.7 Q1280 31.6 1244 32.5 Q1212 24.5 1181 30.2 Q1154 27.1 1127 30.8 Q1100 34.7 1074 28.6 Q1042 32.2 1010 30.9 Q984 31.5 957 30.0 Q925 24.6 893 32.3 Q859 29.4 825 30.7 Q782 28.0 739 32.1 Q708 25.3 678 30.9 Q647 28.8 616 30.7 Q589 31.3 562 31.1 Q522 32.8 481 30.1 Q446 30.1 411 32.6 Q374 27.9 338 32.0 Q306 25.1 273 29.5 Q232 35.4 192 31.6 Q158 31.9 124 28.4 Q83 29.4 42 31.8 Q21 36.1 0 30.1 Z"/>
+		</svg>
+			</section>
+	
+	<section class="rp-showcase" id="rp-showcase" aria-label="حلوياتنا" style="--chapters:6">
+		<div class="rp-showcase__track">
+											<article class="rp-chapter rp-chapter--cupcakes" id="rp-range-cupcakes"
+					style="--accent:#c99be0;--tint:#3f1160" data-tint="#3f1160">
+					<span class="rp-chapter__bgword" aria-hidden="true">كب كيك محشي</span>
+					<div class="rp-chapter__inner">
+						<div class="rp-chapter__copy">
+							<p class="rp-chapter__num">01 <span>/ 06</span><em>طري، محشي، وبيضحّك</em></p>
+							<h2 class="rp-chapter__title">كب كيك محشي</h2>
+							<p class="rp-chapter__line">كيك طري وقلبه محشي فراولة، توت أسود، مشمش، شوكولا أو بندق.</p>
+							<ul class="rp-chapter__tags" aria-label="النكهات">
+																	<li>فراولة</li>
+																	<li>مشمش</li>
+																	<li>توت أسود</li>
+																	<li>شوكولا</li>
+																	<li>بندق</li>
+															</ul>
+							<a class="rp-btn rp-btn--chip" href="range-ar.html#cupcakes">شوف التشكيلة <span aria-hidden="true">&larr;</span></a>
+						</div>
+						<div class="rp-chapter__packs" style="--n:5">
+							<span class="rp-chapter__index" aria-hidden="true">01</span>
+							<span class="rp-chapter__disc" aria-hidden="true"></span>
+																							<span class="rp-chapter__slot" style="--o:-2;--abs:2;z-index:6">
+																		<img class="rp-chapter__pack" src="assets/img/cup-strawberry.webp"
+										srcset="assets/img/cup-strawberry-480.webp 480w, assets/img/cup-strawberry.webp 700w"
+										sizes="(max-width: 899px) 34vw, 22vw"
+										alt="ريماس – كب كيك محشي"
+										width="600" height="800" loading="lazy" decoding="async">
+								</span>
+																							<span class="rp-chapter__slot" style="--o:-1;--abs:1;z-index:8">
+																		<img class="rp-chapter__pack" src="assets/img/cup-apricot.webp"
+										srcset="assets/img/cup-apricot-480.webp 480w, assets/img/cup-apricot.webp 700w"
+										sizes="(max-width: 899px) 34vw, 22vw"
+										alt="ريماس – كب كيك محشي"
+										width="600" height="800" loading="lazy" decoding="async">
+								</span>
+																							<span class="rp-chapter__slot" style="--o:0;--abs:0;z-index:10">
+																		<img class="rp-chapter__pack" src="assets/img/cup-blackberry.webp"
+										srcset="assets/img/cup-blackberry-480.webp 480w, assets/img/cup-blackberry.webp 700w"
+										sizes="(max-width: 899px) 34vw, 22vw"
+										alt="ريماس – كب كيك محشي"
+										width="600" height="800" loading="lazy" decoding="async">
+								</span>
+																							<span class="rp-chapter__slot" style="--o:1;--abs:1;z-index:8">
+																		<img class="rp-chapter__pack" src="assets/img/cup-chocolate.webp"
+										srcset="assets/img/cup-chocolate-480.webp 480w, assets/img/cup-chocolate.webp 700w"
+										sizes="(max-width: 899px) 34vw, 22vw"
+										alt="ريماس – كب كيك محشي"
+										width="600" height="800" loading="lazy" decoding="async">
+								</span>
+																							<span class="rp-chapter__slot" style="--o:2;--abs:2;z-index:6">
+																		<img class="rp-chapter__pack" src="assets/img/cup-hazelnut.webp"
+										srcset="assets/img/cup-hazelnut-480.webp 480w, assets/img/cup-hazelnut.webp 700w"
+										sizes="(max-width: 899px) 34vw, 22vw"
+										alt="ريماس – كب كيك محشي"
+										width="600" height="800" loading="lazy" decoding="async">
+								</span>
+													</div>
+					</div>
+				</article>
+											<article class="rp-chapter rp-chapter--cakes" id="rp-range-cakes"
+					style="--accent:#f6c96b;--tint:#0b3a3f" data-tint="#0b3a3f">
+					<span class="rp-chapter__bgword" aria-hidden="true">كيك</span>
+					<div class="rp-chapter__inner">
+						<div class="rp-chapter__copy">
+							<p class="rp-chapter__num">02 <span>/ 06</span><em>شقفة لكل يوم</em></p>
+							<h2 class="rp-chapter__title">كيك</h2>
+							<p class="rp-chapter__line">شوكولا، رخامي، زبيب وجوز الهند. مقطّع ومغلّف وجاهز إيمتى ما بدّك.</p>
+							<ul class="rp-chapter__tags" aria-label="النكهات">
+																	<li>رخامي</li>
+																	<li>زبيب</li>
+																	<li>شوكولا</li>
+																	<li>جوز الهند</li>
+															</ul>
+							<a class="rp-btn rp-btn--chip" href="range-ar.html#cakes">شوف التشكيلة <span aria-hidden="true">&larr;</span></a>
+						</div>
+						<div class="rp-chapter__packs" style="--n:4">
+							<span class="rp-chapter__index" aria-hidden="true">02</span>
+							<span class="rp-chapter__disc" aria-hidden="true"></span>
+																							<span class="rp-chapter__slot" style="--o:-1.5;--abs:1.5;z-index:7">
+																		<img class="rp-chapter__pack" src="assets/img/cake-marble.webp"
+										srcset="assets/img/cake-marble-480.webp 480w, assets/img/cake-marble.webp 700w"
+										sizes="(max-width: 899px) 34vw, 22vw"
+										alt="ريماس – كيك"
+										width="600" height="800" loading="lazy" decoding="async">
+								</span>
+																							<span class="rp-chapter__slot" style="--o:-0.5;--abs:0.5;z-index:9">
+																		<img class="rp-chapter__pack" src="assets/img/cake-raisin.webp"
+										srcset="assets/img/cake-raisin-480.webp 480w, assets/img/cake-raisin.webp 700w"
+										sizes="(max-width: 899px) 34vw, 22vw"
+										alt="ريماس – كيك"
+										width="600" height="800" loading="lazy" decoding="async">
+								</span>
+																							<span class="rp-chapter__slot" style="--o:0.5;--abs:0.5;z-index:9">
+																		<img class="rp-chapter__pack" src="assets/img/cake-chocolate.webp"
+										srcset="assets/img/cake-chocolate-480.webp 480w, assets/img/cake-chocolate.webp 700w"
+										sizes="(max-width: 899px) 34vw, 22vw"
+										alt="ريماس – كيك"
+										width="600" height="800" loading="lazy" decoding="async">
+								</span>
+																							<span class="rp-chapter__slot" style="--o:1.5;--abs:1.5;z-index:7">
+																		<img class="rp-chapter__pack" src="assets/img/cake-coconut.webp"
+										srcset="assets/img/cake-coconut-480.webp 480w, assets/img/cake-coconut.webp 700w"
+										sizes="(max-width: 899px) 34vw, 22vw"
+										alt="ريماس – كيك"
+										width="600" height="800" loading="lazy" decoding="async">
+								</span>
+													</div>
+					</div>
+				</article>
+											<article class="rp-chapter rp-chapter--brownie" id="rp-range-brownie"
+					style="--accent:#ff6b6f;--tint:#7a0b17" data-tint="#7a0b17">
+					<span class="rp-chapter__bgword" aria-hidden="true">براونيز كلاسيك</span>
+					<div class="rp-chapter__inner">
+						<div class="rp-chapter__copy">
+							<p class="rp-chapter__num">03 <span>/ 06</span><em>الكل بيختارو أوّل</em></p>
+							<h2 class="rp-chapter__title">براونيز كلاسيك</h2>
+							<p class="rp-chapter__line">كثيف، طري وكلّو شوكولا. أوّل شي بتمدّ إيدك عليه.</p>
+							<ul class="rp-chapter__tags" aria-label="النكهات">
+																	<li>طري من جوّا</li>
+																	<li>شوكولا غنية</li>
+																	<li>باكيت فردي</li>
+															</ul>
+							<a class="rp-btn rp-btn--chip" href="range-ar.html#brownie">شوف التشكيلة <span aria-hidden="true">&larr;</span></a>
+						</div>
+						<div class="rp-chapter__packs" style="--n:1">
+							<span class="rp-chapter__index" aria-hidden="true">03</span>
+							<span class="rp-chapter__disc" aria-hidden="true"></span>
+																							<span class="rp-chapter__slot" style="--o:0;--abs:0;z-index:10">
+																		<img class="rp-chapter__pack" src="assets/img/brownie.webp"
+										srcset="assets/img/brownie-480.webp 480w, assets/img/brownie.webp 700w"
+										sizes="(max-width: 899px) 34vw, 22vw"
+										alt="ريماس – براونيز كلاسيك"
+										width="600" height="800" loading="lazy" decoding="async">
+								</span>
+													</div>
+					</div>
+				</article>
+											<article class="rp-chapter rp-chapter--minicakes" id="rp-range-minicakes"
+					style="--accent:#ffb27a;--tint:#5a0f2e" data-tint="#5a0f2e">
+					<span class="rp-chapter__bgword" aria-hidden="true">ميني كيك</span>
+					<div class="rp-chapter__inner">
+						<div class="rp-chapter__copy">
+							<p class="rp-chapter__num">04 <span>/ 06</span><em>حجم صغير، فرحة كبيرة</em></p>
+							<h2 class="rp-chapter__title">ميني كيك</h2>
+							<p class="rp-chapter__line">كيكات صغار لعلبة المدرسة، لاستراحة القهوة، ولكل شي بيناتهن.</p>
+							<ul class="rp-chapter__tags" aria-label="النكهات">
+																	<li>بني</li>
+																	<li>شوكولا</li>
+																	<li>كلاسيك</li>
+															</ul>
+							<a class="rp-btn rp-btn--chip" href="range-ar.html#minicakes">شوف التشكيلة <span aria-hidden="true">&larr;</span></a>
+						</div>
+						<div class="rp-chapter__packs" style="--n:3">
+							<span class="rp-chapter__index" aria-hidden="true">04</span>
+							<span class="rp-chapter__disc" aria-hidden="true"></span>
+																							<span class="rp-chapter__slot" style="--o:-1;--abs:1;z-index:8">
+																		<img class="rp-chapter__pack" src="assets/img/mini-brown.webp"
+										srcset="assets/img/mini-brown-480.webp 480w, assets/img/mini-brown.webp 700w"
+										sizes="(max-width: 899px) 34vw, 22vw"
+										alt="ريماس – ميني كيك"
+										width="600" height="800" loading="lazy" decoding="async">
+								</span>
+																							<span class="rp-chapter__slot" style="--o:0;--abs:0;z-index:10">
+																		<img class="rp-chapter__pack" src="assets/img/mini-chocolate.webp"
+										srcset="assets/img/mini-chocolate-480.webp 480w, assets/img/mini-chocolate.webp 700w"
+										sizes="(max-width: 899px) 34vw, 22vw"
+										alt="ريماس – ميني كيك"
+										width="600" height="800" loading="lazy" decoding="async">
+								</span>
+																							<span class="rp-chapter__slot" style="--o:1;--abs:1;z-index:8">
+																		<img class="rp-chapter__pack" src="assets/img/mini-classic.webp"
+										srcset="assets/img/mini-classic-480.webp 480w, assets/img/mini-classic.webp 700w"
+										sizes="(max-width: 899px) 34vw, 22vw"
+										alt="ريماس – ميني كيك"
+										width="600" height="800" loading="lazy" decoding="async">
+								</span>
+													</div>
+					</div>
+				</article>
+											<article class="rp-chapter rp-chapter--arabian" id="rp-range-arabian"
+					style="--accent:#e9c98b;--tint:#0e3a2a" data-tint="#0e3a2a">
+					<span class="rp-chapter__bgword" aria-hidden="true">حلويات عربية</span>
+					<div class="rp-chapter__inner">
+						<div class="rp-chapter__copy">
+							<p class="rp-chapter__num">05 <span>/ 06</span><em>من السفرة اللبنانية</em></p>
+							<h2 class="rp-chapter__title">حلويات عربية</h2>
+							<p class="rp-chapter__line">غريبة، نمّورة وجوز الهند. كلاسيكيات السفرة اللبنانية.</p>
+							<ul class="rp-chapter__tags" aria-label="النكهات">
+																	<li>نمّورة</li>
+																	<li>غريبة</li>
+																	<li>جوز الهند</li>
+															</ul>
+							<a class="rp-btn rp-btn--chip" href="range-ar.html#arabian">شوف التشكيلة <span aria-hidden="true">&larr;</span></a>
+						</div>
+						<div class="rp-chapter__packs" style="--n:3">
+							<span class="rp-chapter__index" aria-hidden="true">05</span>
+							<span class="rp-chapter__disc" aria-hidden="true"></span>
+																							<span class="rp-chapter__slot" style="--o:-1;--abs:1;z-index:8">
+																		<img class="rp-chapter__pack" src="assets/img/arabic-namora.webp"
+										srcset="assets/img/arabic-namora-480.webp 480w, assets/img/arabic-namora.webp 700w"
+										sizes="(max-width: 899px) 34vw, 22vw"
+										alt="ريماس – حلويات عربية"
+										width="600" height="800" loading="lazy" decoding="async">
+								</span>
+																							<span class="rp-chapter__slot" style="--o:0;--abs:0;z-index:10">
+																		<img class="rp-chapter__pack" src="assets/img/arabic-ghraybi.webp"
+										srcset="assets/img/arabic-ghraybi-480.webp 480w, assets/img/arabic-ghraybi.webp 700w"
+										sizes="(max-width: 899px) 34vw, 22vw"
+										alt="ريماس – حلويات عربية"
+										width="600" height="800" loading="lazy" decoding="async">
+								</span>
+																							<span class="rp-chapter__slot" style="--o:1;--abs:1;z-index:8">
+																		<img class="rp-chapter__pack" src="assets/img/arabic-coconut.webp"
+										srcset="assets/img/arabic-coconut-480.webp 480w, assets/img/arabic-coconut.webp 700w"
+										sizes="(max-width: 899px) 34vw, 22vw"
+										alt="ريماس – حلويات عربية"
+										width="600" height="800" loading="lazy" decoding="async">
+								</span>
+													</div>
+					</div>
+				</article>
+											<article class="rp-chapter rp-chapter--dates" id="rp-range-dates"
+					style="--accent:#f2b544;--tint:#5a3306" data-tint="#5a3306">
+					<span class="rp-chapter__bgword" aria-hidden="true">معمول</span>
+					<div class="rp-chapter__inner">
+						<div class="rp-chapter__copy">
+							<p class="rp-chapter__num">06 <span>/ 06</span><em>عالطريقة التقليدية</em></p>
+							<h2 class="rp-chapter__title">معمول</h2>
+							<p class="rp-chapter__line">معمول بالتمر: إكسترا، مجدولي وتمر. مخبوز عالطريقة التقليدية.</p>
+							<ul class="rp-chapter__tags" aria-label="النكهات">
+																	<li>مجدولي</li>
+																	<li>كلاسيك</li>
+																	<li>إكسترا</li>
+																	<li>تمر</li>
+															</ul>
+							<a class="rp-btn rp-btn--chip" href="range-ar.html#dates">شوف التشكيلة <span aria-hidden="true">&larr;</span></a>
+						</div>
+						<div class="rp-chapter__packs" style="--n:4">
+							<span class="rp-chapter__index" aria-hidden="true">06</span>
+							<span class="rp-chapter__disc" aria-hidden="true"></span>
+																							<span class="rp-chapter__slot" style="--o:-1.5;--abs:1.5;z-index:7">
+																		<img class="rp-chapter__pack" src="assets/img/dates-majdoli.webp"
+										srcset="assets/img/dates-majdoli-480.webp 480w, assets/img/dates-majdoli.webp 700w"
+										sizes="(max-width: 899px) 34vw, 22vw"
+										alt="ريماس – معمول"
+										width="600" height="800" loading="lazy" decoding="async">
+								</span>
+																							<span class="rp-chapter__slot" style="--o:-0.5;--abs:0.5;z-index:9">
+																		<img class="rp-chapter__pack" src="assets/img/dates-classic.webp"
+										srcset="assets/img/dates-classic-480.webp 480w, assets/img/dates-classic.webp 700w"
+										sizes="(max-width: 899px) 34vw, 22vw"
+										alt="ريماس – معمول"
+										width="600" height="800" loading="lazy" decoding="async">
+								</span>
+																							<span class="rp-chapter__slot" style="--o:0.5;--abs:0.5;z-index:9">
+																		<img class="rp-chapter__pack" src="assets/img/dates-extra.webp"
+										srcset="assets/img/dates-extra-480.webp 480w, assets/img/dates-extra.webp 700w"
+										sizes="(max-width: 899px) 34vw, 22vw"
+										alt="ريماس – معمول"
+										width="600" height="800" loading="lazy" decoding="async">
+								</span>
+																							<span class="rp-chapter__slot" style="--o:1.5;--abs:1.5;z-index:7">
+																		<img class="rp-chapter__pack" src="assets/img/dates-tamara.webp"
+										srcset="assets/img/dates-tamara-480.webp 480w, assets/img/dates-tamara.webp 700w"
+										sizes="(max-width: 899px) 34vw, 22vw"
+										alt="ريماس – معمول"
+										width="600" height="800" loading="lazy" decoding="async">
+								</span>
+													</div>
+					</div>
+				</article>
+					</div>
+
+		<div class="rp-showcase__bg" aria-hidden="true"></div>
+
+		<nav class="rp-showcase__progress" aria-label="انتقل إلى تشكيلة">
+			<div class="rp-showcase__bar" aria-hidden="true"><span></span></div>
+			<ol>
+									<li><a href="#rp-range-cupcakes" data-index="0" style="--accent:#c99be0">كب كيك محشي</a></li>
+									<li><a href="#rp-range-cakes" data-index="1" style="--accent:#f6c96b">كيك</a></li>
+									<li><a href="#rp-range-brownie" data-index="2" style="--accent:#ff6b6f">براونيز كلاسيك</a></li>
+									<li><a href="#rp-range-minicakes" data-index="3" style="--accent:#ffb27a">ميني كيك</a></li>
+									<li><a href="#rp-range-arabian" data-index="4" style="--accent:#e9c98b">حلويات عربية</a></li>
+									<li><a href="#rp-range-dates" data-index="5" style="--accent:#f2b544">معمول</a></li>
+							</ol>
+		</nav>
+	</section>
+
+	
+		<section class="rp-story rp-story--statement" aria-labelledby="rp-story-title">
+		<span class="rp-story__bg notranslate" translate="no" aria-hidden="true" dir="ltr">Rimas</span>						<div class="rp-story__copy">
+			<p class="rp-eyebrow">رسالتنا</p>
+			<h2 id="rp-story-title" class="rp-h2" data-reveal data-lit>أكتر من حلويات. <em>دفا، حنين وفرح.</em></h2>
+			<p data-reveal>منجمع غنى التراث اللبناني مع النكهات يلّي بتحبّوها، لتحسّ مع كل لقمة إنّك أقرب شوي عالبيت.</p>
+			<ul class="rp-values">
+				<li data-reveal><strong>صُنع في لبنان</strong><span>منخبزها بمجدل عنجر، بقلب البقاع.</span></li>
+				<li data-reveal><strong>من تقاليدنا</strong><span>وصفات أصيلة بلمسة عصرية.</span></li>
+				<li data-reveal><strong>مغلّفة لكل لحظة</strong><span>شنطة المدرسة، استراحة القهوة، وسفرة العيلة.</span></li>
+			</ul>
+			<div class="rp-film notranslate" id="bakery" translate="no">
+				<video controls playsinline muted preload="none" width="1280" height="720" poster="assets/img/bakery-tour.webp" src="./assets/video/bakery.mp4" aria-label="فريقنا عم يحضّر الصواني ويفحص المعمول بعد الخَبز ويغلّف الكيك بمجدل عنجر. فيديو بلا صوت."></video>
+				<button type="button" hidden>
+					<svg aria-hidden="true" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="currentColor"/><path d="M19 14v20l16-10Z" fill="#38160f"/></svg>
+					<span>جوّا معملنا						<small>مجدل عنجر، لبنان · <bdi dir="ltr">0:20</bdi></small>
+					</span>
+				</button>
+			</div>
+			<a class="rp-btn rp-btn--gold" href="journey-ar.html" data-reveal>رحلتنا</a>
+		</div>
+	</section>
+
+	<section class="rp-contact" id="rp-contact" aria-labelledby="rp-contact-title">
+		<img class="rp-contact__logo" src="assets/img/logo.webp" alt="ريماس – مذاق طيّب، اختيار موفّق" width="700" height="325" loading="lazy">
+		<h2 id="rp-contact-title" class="rp-contact__title" data-reveal>خلّينا نحلّي <em>كل لحظة.</em></h2>
+		<a class="rp-btn rp-btn--gold" href="range-ar.html">شوف التشكيلة</a>
+		<div class="rp-contact__actions" data-reveal>
+											</div>
+			</section>
+
+</main>
+<footer class="demoFoot"><a href="../../index.html#work">Omar Adila · Portfolio demo</a></footer><script src='assets/vendor/gsap.min.js'></script><script src='assets/vendor/ScrollTrigger.min.js'></script><script src='assets/js/home.js'></script><script src='assets/js/journey.js'></script><a href="../../index.html#work" dir="ltr" style="position:fixed;bottom:12px;left:12px;background:#191a1ce8;color:#fff;padding:9px 15px;border-radius:30px;font:500 12px/1.3 Arial,sans-serif;box-shadow:0 3px 12px #0002;text-decoration:none;z-index:2147483646">← Omar Adila · Portfolio demo</a></body></html>
