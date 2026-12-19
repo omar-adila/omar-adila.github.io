@@ -702,7 +702,31 @@
       }
     }
   </style>
-</head>
+<style id="demo-mobile">
+/* Keep both switches within thumb reach without covering dishes or form fields. */
+@media (max-width:768px) {
+  #floatingControls {
+    inset: 12px 12px auto !important;
+    transform: none;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0;
+    border: 0;
+    background: none;
+    box-shadow: none;
+    backdrop-filter: none;
+    pointer-events: none;
+  }
+  #floatingControls .control-btn { width: 40px; height: 40px; pointer-events: auto; cursor: pointer }
+  #floatingControls .control-divider, #floatingControls .btn-tooltip { display: none }
+  nav .nav-links { gap: 8px }
+  nav .nav-links a { font-size: clamp(10px,3vw,12px); margin-inline: 0 }
+  nav .logo { font-size: min(5.6vw,22px) }
+  .tabs { top: 100px; padding: 10px 8px; gap: 6px }
+  .tabs .tab-btn { width: min(29vw,94px); height: 65px; font-size: 10px }
+  .menu-section { scroll-margin-top: 266px }
+}
+</style></head>
 <body>
 
   <div class="cursor" id="cursor"></div>
